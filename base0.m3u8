@@ -73,7 +73,7 @@ http://e6.online.video.rbc.ru/online2/rbctv_1080p/mono.m3u8
 http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/tracks-v1a1/mono.m3u8
 #EXTINF:0,RT Д
 #EXTGRP:NEWS
-http://streaming.goodstream.icu/live/554-req_offset_28000000-req_window_0-3k_v5.m3u8
+https://cdn-01.bonus-tv.ru/rtdoc/playlist.m3u8
 #EXTINF:0,cgtn русский
 #EXTGRP:NEWS
 http://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
@@ -99,7 +99,7 @@ http://88.212.7.11/live/test_skynews/playlist.m3u8
 #EXTINF:0,bbc world hd
 #EXTGRP:INTER
 http://88.212.7.11/live/test_bbc_world/playlist.m3u8?http://185.19.191.4:8090/BBCNEWS/index.m3u8
-#EXTINF:0,TVP info
+#EXTINF:0,TVP world
 #EXTGRP:INTER
 http://88.212.7.11/live/test_tvp_world/playlist.m3u8
 #EXTINF:0,cnn
@@ -138,6 +138,9 @@ https://d9quh89lh7dtw.cloudfront.net/public-output/index.m3u8
 #EXTINF:0,RT
 #EXTGRP:INTER
 https://rt-fra.rttv.com/live/rtnews/playlist.m3u8?http://rt-glb.rttv.com/dvr/rtnews/playlist_2500Kb.m3u8
+#EXTINF:0,RT doc
+#EXTGRP:INTER
+https://rt-rtd.rttv.com/dvr/rtdoc/playlist.m3u8
 #EXTINF:0,RT ar
 #EXTGRP:INTER
 https://rt-fra.rttv.com/live/rtarab/playlist.m3u8
@@ -537,9 +540,6 @@ https://str34.fluid.stream/RadioItalia5/livestream/chunklist_w217619655.m3u8
 #EXTINF:0,CAM stereo5
 #EXTGRP:MUSICA
 https://stream1.aswifi.it/stereo5/live/index.m3u8
-#EXTINF:0,telemontecarlo
-#EXTGRP:MUSICA
-https://stream10.xdevel.com/video17s975955-2173/stream/playlist.m3u8
 #EXTINF:0,capital
 #EXTGRP:MUSICA
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S35394734/Z6U2wGoDYANk/playlist.m3u8
@@ -564,58 +564,56 @@ http://wms.shared.streamshow.it/canale51/canale51/playlist.m3u8
 #EXTINF:0,ER love fm
 #EXTGRP:MUSICA
 http://56b50ada2d659.streamlock.net/LoveFM/livestream/playlist.m3u8
-#EXTINF:0,ibiza cam
+#EXTINF:0,660 ibiza cam
 #EXTGRP:MUSICA
 https://str48.fluid.stream/RadioIbizaTV/livestream/chunklist.m3u8
-#EXTINF:0,kiss kiss
+#EXTINF:0,158 kiss kiss
 #EXTGRP:MUSICA
-https://kk.fluid.stream/KKMulti/smil:KissKissTV.smil/chunklist_w408080531_b3128000_slita.m3u8
-#EXTINF:0,kk napoli
+https://kk.fluid.stream/KKMulti/smil:KissKissTV.smil/chunklist.m3u8
+#EXTINF:0,76 kiss kiss napoli
 #EXTGRP:MUSICA
-https://kk.fluid.stream/KKTVNapoli/smil:KKTVNapoli.smil/chunklist_w1915460008_b2128000_slita.m3u8
+https://kk.fluid.stream/KKTVNapoli/smil:KKTVNapoli.smil/chunklist.m3u8
 #EXTINF:0,kisskiss italia
 #EXTGRP:MUSICA
 https://kk.fluid.stream/KKTV01/livestream/chunklist.m3u8
 #EXTINF:0,birikina v
 #EXTGRP:MUSICA
 https://str02.fluid.stream/RadioBirikinaTV/livestream/chunklist.m3u8
-#EXTINF:0,parsifal ab
+#EXTINF:0,AB 98 parsifal
 #EXTGRP:MUSICA
 http://stream9.xdevel.com/video0s976542-1303/stream/playlist.m3u8
-#EXTINF:0,pescara ab
+#EXTINF:0,AB pescara
 #EXTGRP:MUSICA
-https://cdn146-fra.azotosolutions.com:8443/cdnedge13/smil:live13.smil/chunklist_w292119556_b4692000.m3u8
-#EXTINF:0,norba pu
+https://cdn146-fra.azotosolutions.com:8443/cdnedge13/smil:live13.smil/chunklist.m3u8
+#EXTINF:0,PU norba
 #EXTGRP:MUSICA
 https://stream12.xdevel.com/video0s975885-2349/stream/chunks_dvr.m3u8
 #EXTINF:0,studio delta 777
-#EXTINF:0,rgold
+#EXTINF:0,PI rgold 80-90
 #EXTGRP:MUSICA
 https://load-balancer.azotosolutions.com/cdnedge5/smil:live5.smil/playlist.m3u8
+#EXTINF:0,ER studio delta
 #EXTGRP:MUSICA
 https://5ce9406b73c33.streamlock.net/RSD/ngrp:livestream_all/playlist.m3u8
-#EXTINF:0,system pu
+#EXTINF:0,PU system
 #EXTGRP:MUSICA
-https://srvx1.selftv.video/systemtv/smil:live/chunklist_w1045559073_b1600000_sleng_t64MTYwMGticHM=.m3u8
-#EXTINF:0,zerouno sc
+https://srvx1.selftv.video/systemtv/smil:live/chunklist.m3u8
+#EXTINF:0,SC zerouno
 #EXTGRP:MUSICA
 https://64b16f23efbee.streamlock.net/zerounotvmusic/zerounotvmusic/playlist.m3u8
-#EXTINF:0,studio90sc
+#EXTINF:0,SC studio90
 #EXTGRP:MUSICA
-https://64b16f23efbee.streamlock.net/studio90italiatv/studio90italiatv/chunklist_w790384943.m3u8
-#EXTINF:0,tvr7sc
+https://64b16f23efbee.streamlock.net/studio90italiatv/studio90italiatv/chunklist.m3u8
+#EXTINF:0,SC tvr7
 #EXTGRP:MUSICA
 https://panel.tvstream.cl:1936/8040/8040/chunklist_w660908305.m3u8
-#EXTINF:0,rmc101sc
+#EXTINF:0,SC rmc101
 #EXTGRP:MUSICA
 https://5db313b643fd8.streamlock.net/RMC101TV/RMC101TV/playlist.m3u8
-#EXTINF:0,effe sc
-#EXTGRP:MUSICA
-http://585b674743bbb.streamlock.net:443/9086/9086/playlist.m3u8
 #EXTINF:0,total music
 #EXTGRP:MUSICA
 http://stream.elektamedia.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/mono.m3u8
-#EXTINF:0,tm dance
+#EXTINF:0,tm dance/ent comedy
 #EXTGRP:MUSICA
 http://stream.elektamedia.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/mono.m3u8
 #EXTINF:0,tm 80s
@@ -624,27 +622,18 @@ http://stream.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/mono.m3u
 #EXTINF:0,tm 00s
 #EXTGRP:MUSICA
 http://cdn.40mediagroup.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:0,tm concerts
+#EXTINF:0,tm concerts/ent extreme
 #EXTGRP:MUSICA
 http://stream.elektamedia.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/mono.m3u8
-#EXTINF:0,fantasia tv
-#EXTGRP:MUSICA
-http://v2.tustreaming.cl/fantasiatv/tracks-v1a1/mono.ts.m3u8
 #EXTINF:0,parentesis tv
 #EXTGRP:MUSICA
 http://freya.mivideo.pro/parentesistv/tracks-v1a1/mono.m3u8
-#EXTINF:0,entergeek
-#EXTGRP:MUSICA
-http://backend.energeek.cl/webtv/egretroweb/tracks-v1a1/mono.m3u8?token=W3bEnerG33k2026
 #EXTINF:0,activa
 #EXTGRP:MUSICA
 http://streamtv.mediasector.es/hls/activatv/mono.m3u8
 #EXTINF:0,audiokiss
 #EXTGRP:MUSICA
 https://master.tucableip.com/audiokisstv/index.m3u8
-#EXTINF:0,planeta tv
-#EXTGRP:MUSICA
-http://tls-cl.cdnz.cl/planetatv/live/chunklist_w1676027913.m3u8
 
 #EXTINF:0,o2tv
 #EXTGRP:MUZRU
@@ -1321,6 +1310,9 @@ http://dmi3y-tv.online/hls/zabava/CH_2X2_6.m3u8
 #EXTGRP:PUBLIC
 http://hlsstr04.svc.iptv.rt.ru/hls/CH_2X2_7/variant.m3u8
 
+#EXTINF:0,эхо тв
+#EXTGRP:CABLE
+https://live-echotv.cdnvideo.ru/echotv/echotv.sdp/tracks-v1a1/mono.ts.m3u8?hls_proxy_host=b0c143d388b8ad16aba06be96e6d5edd
 #EXTINF:0,art
 #EXTGRP:CABLE
 http://5.188.

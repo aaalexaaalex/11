@@ -57,12 +57,17 @@ http://107.150.60.122/live/cctv16hd.m3u8
 #EXTINF:0,CCTV17Agriculture
 #EXTGRP:china
 http://107.150.60.122/live/cctv17hd.m3u8
+
 #EXTINF:0,CCTV8k
 #EXTGRP:china
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k
+
+#EXTINF:0,北京卫视 Beijing Arts
+#EXTGRP:china
+http://198.204.228.26/live/btv2.m3u8
 #EXTINF:0,北京卫视 Beijing Documentary Education
 #EXTGRP:china
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btv3
+http://198.204.228.26/live/btv3.m3u8
 #EXTINF:0,北京卫视 Beijing
 #EXTGRP:china
 http://198.204.228.26/live/bjwshd.m3u8
@@ -168,58 +173,40 @@ http://198.204.228.26/live/btws.m3u8
 #EXTINF:0,大湾区卫视 Greater Bay
 #EXTGRP:china
 http://198.204.228.26/live/nfws.m3u8
-
-#EXTINF:0,台视 TTV Finance
-#EXTGRP:china
-http://107.150.60.122/live/ttv.m3u8
-#EXTINF:0,台视财经 TTV Finance
-#EXTGRP:china
-http://107.150.60.122/live/ttvcj.m3u8
-#EXTINF:0,台视综合 TTV Comprehensive
-#EXTGRP:china
-http://107.150.60.122/live/ttvzh.m3u8
-#EXTINF:0,公视 PTS
-#EXTGRP:china
-http://107.150.60.122/live/pts.m3u8
-#EXTINF:0,公视少儿 PTS Children
-#EXTGRP:china
-http://107.150.60.122/live/ptsse.m3u8
-#EXTINF:0,公视台语 PTS Taiwanese
-#EXTGRP:china
-http://107.150.60.122/live/ptsty.m3u8
-#EXTINF:0,华视 CTS
-#EXTGRP:china
-http://107.150.60.122/live/cts.m3u8
-#EXTINF:0,华视教育文化 CTS Education and Culture
-#EXTGRP:china
-http://107.150.60.122/live/ctsjy.m3u8
-#EXTINF:0,华视新闻资讯 CTS News
-#EXTGRP:china
-http://107.150.60.122/live/ctsnews.m3u8
-#EXTINF:0,中视 CTV
-#EXTGRP:china
-http://107.150.60.122/live/ctv.m3u8
-#EXTINF:0,喜剧影院 Comedy Cinema
-#EXTGRP:china
-http://107.150.60.122/live/vlxjyy.m3u8
-#EXTINF:0,黄百鸣 Raymond Wong
-#EXTGRP:china
-http://107.150.60.122/live/vlhbm.m3u8
-#EXTINF:0,周润发 Chow Yun-fat
-#EXTGRP:china
-http://107.150.60.122/live/vlzrf.m3u8
 #EXTINF:0,西游记 Journey to the West
 #EXTGRP:china
 http://173.208.234.146/live/vlxyj.m3u8
-#EXTINF:0,客家戏曲 Hakka opera
+
+#EXTINF:0,臺灣電視公司 ttv
 #EXTGRP:china
-http://220.135.241.47:8307/0.ts
-#EXTINF:0,好好帮 Help well
+http://211.72.174.95:8112/0.ts
+#EXTINF:0,中视 ctv
 #EXTGRP:china
-http://220.135.241.47:8303/0.ts
+http://211.72.174.95:8113/0.ts
+#EXTINF:0,华视 cts
+#EXTGRP:china
+http://211.72.174.95:8114/0.ts
+#EXTINF:0,民間全民電視公司 formosa tv
+#EXTGRP:china
+http://211.72.174.95:8115/0.ts
+#EXTINF:0,公視1台 Taiwan1
+#EXTGRP:china
+http://211.72.174.95:8116/0.ts
+#EXTINF:0,民間全民電視公司 formosa news
+#EXTGRP:china
+http://211.72.174.95:8117/0.ts
 #EXTINF:0,凯撒饭店 Caesars Hotel
 #EXTGRP:china
 http://211.72.174.95:8118/0.ts
+#EXTINF:0,凯撒饭店 Caesars Hotel2
+#EXTGRP:china
+http://211.72.174.95:8120/0.ts
+#EXTINF:0,凯撒饭店 Caesars Hotel3
+#EXTGRP:china
+http://211.72.174.95:8122/0.ts
+#EXTINF:0,凯撒饭店 Caesars Hotel4
+#EXTGRP:china
+http://211.72.174.95:8125/0.ts
 
 #EXTINF:0,Asharq_Discovery
 #EXTGRP:arab
@@ -478,24 +465,21 @@ http://185.121.1.163:8083/Sinamo/index.m3u8
 #EXTGRP:UZ
 http://185.121.1.163:8083/Jahonnamo/index.m3u8
 
-#EXTINF:0,щелково тв
+#EXTINF:0,щелково тв41
 #EXTGRP:центр
 http://stream1.tv41.ru/hls/540/live.m3u8
-#EXTINF:0,серпухов тв
+#EXTINF:0,тв серпухов
 #EXTGRP:центр
 http://live-otvmedia.cdnvideo.ru/otvmedia/otvmedia/playlist.m3u8
 #EXTINF:0,раменское тв
 #EXTGRP:центр
 https://e10-ll.facecast.net/rtv/0.m3u8
-#EXTINF:0,ликино-дулево
+#EXTINF:0,ликино-дулево аист
 #EXTGRP:центр
 http://141.101.205.134:8080/hls/tvaist.m3u8
-#EXTINF:0,ника тв
+#EXTINF:0,калуга ника тв
 #EXTGRP:центр
 http://rt-ct-kaluga-htlive.cdn.ngenix.net/hls/CH_R01_NIKA/variant.m3u8?http://live-nikatv.cdnvideo.ru/nikatv/nikatv.sdp/playlist.m3u8
-#EXTINF:0,эхо тв
-#EXTGRP:центр
-https://live-echotv.cdnvideo.ru/echotv/echotv.sdp/tracks-v1a1/mono.ts.m3u8?hls_proxy_host=b0c143d388b8ad16aba06be96e6d5edd
 #EXTINF:0,отр калуга
 #EXTGRP:центр
 http://rt-ct-kaluga-htlive.cdn.ngenix.net/hls/CH_R01_OTR/playlist.m3u8
@@ -508,6 +492,9 @@ http://rt-ct-kaluga-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/playlist.m3u8
 #EXTINF:0,тверской проспект
 #EXTGRP:центр
 https://rt-ct-tver-htlive.cdn.ngenix.net/hls/CH_R01_TVERPROSP/playlist.m3u8
+#EXTINF:0,панорама тв fhd тверь
+#EXTGRP:центр
+http://93.91.113.8:88/Panorama_TV_HD/index.m3u8
 #EXTINF:0,отр тверь
 #EXTGRP:центр
 https://rt-ct-tver-htlive.cdn.ngenix.net/hls/CH_R01_OTR/playlist.m3u8
@@ -520,9 +507,6 @@ https://rt-ct-tver-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1/playlist.m3u8
 #EXTINF:0,24 тверь
 #EXTGRP:центр
 https://rt-ct-tver-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/playlist.m3u8
-#EXTINF:0,панорама тв fhd тверь
-#EXTGRP:центр
-http://93.91.113.8:88/Panorama_TV_HD/index.m3u8
 #EXTINF:0,ткр
 #EXTGRP:центр
 http://rt-ct-ryaz-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_RYAZ_TKP/playlist.m3u8
@@ -760,7 +744,7 @@ https://rt-ct-lipetsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_LIPETSK_ROSSIA24/p
 #EXTINF:0,вот тв
 #EXTGRP:центр
 http://rt-ct-lipetsk-htlive.cdn.ngenix.net/hls/CH_R01_VOTTV/playlist.m3u8
-#EXTINF:0,липецкое время
+#EXTINF:0,липецк24
 #EXTGRP:центр
 https://rt-ct-lipetsk-htlive.cdn.ngenix.net/hls/CH_R01_LIPTIME/playlist.m3u8
 #EXTINF:0,елец тв
@@ -1199,24 +1183,21 @@ https://live1.1tvcrimea.ru/milletlive.m3u8
 #EXTINF:0,россия 1 крым
 #EXTGRP:crimea
 http://dmi3y-tv.online/hls/smotrim/region/CH_RUSSIA1_SMRPL.m3u8
-#EXTINF:0,твц крым
-#EXTGRP:crimea
-http://185.71.81.6:80/10/index.m3u8
 #EXTINF:0,крым 24
 #EXTGRP:crimea
 https://streaming.televizor-24-tochka.ru/live/28-req_offset_28000000-req_window_0-1k_v5.m3u8
 #EXTINF:0,первый республиканский
 #EXTGRP:crimea
-https://streaming.televizor-24-tochka.ru/live/27-req_offset_28000000-req_window_0-1k_v5.m3u8
+https://streaming.televizor-24-tochka.ru/live/27.m3u8
 #EXTINF:0,луганск 24
 #EXTGRP:crimea
 https://streaming.televizor-24-tochka.ru/live/29-req_offset_28000000-req_window_0-1k_v5.m3u8
 #EXTINF:0,za тв
 #EXTGRP:crimea
-https://streaming.televizor-24-tochka.ru/live/25-req_offset_28000000-req_window_0-1k_v5.m3u8
+https://streaming.televizor-24-tochka.ru/live/25.m3u8
 #EXTINF:0,таврия
 #EXTGRP:crimea
-https://streaming.televizor-24-tochka.ru/live/24-req_offset_28000000-req_window_0-1k_v5.m3u8
+https://streaming.televizor-24-tochka.ru/live/24.m3u8
 #EXTINF:0,нтс тв
 #EXTGRP:crimea
 http://peqk71plnjy.a.trbcdn.net/livemaster/w4kz7pki62_nts_tv/playlist.m3u8

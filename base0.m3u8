@@ -180,9 +180,6 @@ http://tv-trtworld.medya.trt.com.tr/master.m3u8
 #EXTINF:0,wion in
 #EXTGRP:INTER
 http://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
-#EXTINF:0,bloomberg mn
-#EXTGRP:INTER
-http://cdn3.skygo.mn/live/disk1/BloombergMon/HLS-FTA/BloombergMon.m3u8
 #EXTINF:0,top news
 #EXTGRP:INTER
 http://live.topnews.co.th/hls/topnews_a_720.m3u8
@@ -283,6 +280,9 @@ http://7.hls.gd/ch3594/mono.m3u8?token=aaalex.v2_zlRM6C3BEipoxQIi2o3LGeVh3ZQ7vKp
 #EXTINF:0,4ever music ua
 #EXTGRP:MUSIC
 http://qhdb9try.megogo.xyz/iptv/4WFGPXEW7AHPLB/15278/mono.m3u8
+#EXTINF:0,liberty pop
+#EXTGRP:MUSIC
+http://7.hls.gd/ch2796/mono.m3u8?token=aaalex.v2_yoh_W0-KySf4Edc0Kg0nXJuYid4yp6iDfDCPvSK7QTnzct9-FoX_JaPbyt9Q-8w94tiqir7JBXo
 #EXTINF:0,my hits ee
 #EXTGRP:MUSIC
 http://7.hls.gd/ch3721/mono.m3u8?token=aaalex.v2_rJSOP_vIolOvYxdKA7zXZGpE9jrsaHGkkrvE9XHJv6fMoAQTeAibhs86IK00NzwpLgxcTHbqeD4
@@ -716,15 +716,15 @@ http://qhdb9try.megogo.xyz/iptv/4WFGPXEW7AHPLB/9053/mono.m3u8
 #EXTINF:0,bridge hits
 #EXTGRP:MUZRU
 http://qhdb9try.megogo.xyz/iptv/4WFGPXEW7AHPLB/711/mono.m3u8
-#EXTINF:0,etv
+#EXTINF:0,музыка1
 #EXTGRP:MUZRU
-http://qhdb9try.megogo.xyz/iptv/4WFGPXEW7AHPLB/20162/mono.m3u8
+http://nekmqanm.velstraso.top/iptv/4WFGPXEW7AHPLB/18077/index.m3u8
+#EXTINF:0,музыка кино
+#EXTGRP:MUZRU
+http://nekmqanm.velstraso.top/iptv/4WFGPXEW7AHPLB/18081/index.m3u8
 #EXTINF:0,europa plus tv
 #EXTGRP:MUZRU
 hhttp://stream.mcquack.net/184/index.m3u8
-#EXTINF:0,global тв
-#EXTGRP:MUZRU
-http://cdn4.skygo.mn/live/disk1/GlobalTV/HLSv3-FTA/GlobalTV.m3u8
 #EXTINF:0,жара
 #EXTGRP:MUZRU
 http://stream.mcquack.net/386/index.m3u8
@@ -1051,7 +1051,7 @@ http://s14131.cdn.ngenix.net/hls/CH_R04_ROSSIA1_KAM/variant.m3u8
 #EXTINF:0,матч тв
 #EXTGRP:PUBLIC
 http://5.188.221.43:8080/play/match
-#EXTINF:0,нтв hd
+#EXTINF:0,нтв mos
 #EXTGRP:PUBLIC
 http://rt-mos-htlive.cdn.ngenix.net/hls/CH_R03_NTV/variant.m3u8
 #EXTINF:0,нтв мир
@@ -1071,16 +1071,19 @@ http://cdn.ntv.ru/ntv4_sd/tracks-v1a1/mono.m3u8
 http://cdn.ntv.ru/ntv7_sd/tracks-v1a1/mono.m3u8
 #EXTINF:0,5 канал +0
 #EXTGRP:PUBLIC
-http://hlsstr04.svc.iptv.rt.ru/hls/CH_5TV/variant.m3u8
+http://hlsstr03.svc.iptv.rt.ru/hls/CH_5TV/variant.m3u8
+#EXTINF:0,5 канал int
+#EXTGRP:PUBLIC
+https://cdn4.skygo.mn/live/disk1/Channel_5/HLSv3-FTA/Channel_5.m3u8
 #EXTINF:0,5 канал +2
 #EXTGRP:PUBLIC
 http://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R03_OTT_5TV_EKT/variant.m3u8
 #EXTINF:0,5 канал +4
 #EXTGRP:PUBLIC
-http://hlsstr04.svc.iptv.rt.ru/hls/CH_5TV_4/variant.m3u8
+http://hlsstr03.svc.iptv.rt.ru/hls/CH_5TV_4/variant.m3u8
 #EXTINF:0,5 канал +7
 #EXTGRP:PUBLIC
-http://hlsstr04.svc.iptv.rt.ru/hls/CH_5TV_7/variant.m3u8
+http://hlsstr03.svc.iptv.rt.ru/hls/CH_5TV_7/variant.m3u8
 #EXTINF:0,россия к +0
 #EXTGRP:PUBLIC
 http://hlsstr04.svc.iptv.rt.ru/hls/CH_RUSSIAK/variant.m3u8
@@ -1492,6 +1495,18 @@ http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIAKHD_7.m3u8
 #EXTINF:0,нтв hd
 #EXTGRP:HD
 http://cdn2.ntv.ru/ntv0_hd/playlist.m3u8
+#EXTINF:0,нтв мск hd
+#EXTGRP:HD
+http://cdn.ntv.ru/ntv-msk_hd/tracks-v1a1/playlist.m3u8
+#EXTINF:0,нтв спб hd
+#EXTGRP:HD
+https://cdn2.ntv.ru/ntv-spb/index.m3u8
+#EXTINF:0,5 канал hd
+#EXTGRP:HD
+http://7.hls.gd/ch068/mono.m3u8?token=aaalex.v2_UAszfsQ4pDDMnZR60B61Cf9C4rB1f2JcpSBV5cJAF-yK8FDFg42alXO81VnVmMOCTDwD-mEq
+#EXTINF:0,твц hd
+#EXTGRP:HD
+http://7.hls.gd/ch022/mono.m3u8?token=aaalex.v2_vXb6Mjvig-PYh3x5taWpLAoJWYFn_KWKEkJwCu0wWxc4uSF0YndFMPrtbXk2vTNbXJQ-ezv6
 #EXTINF:0,discovery hd
 #EXTGRP:HD
 http://stream.mcquack.net/177/index.m3u8
@@ -1525,7 +1540,7 @@ http://qhdb9try.megogo.xyz/iptv/4WFGPXEW7AHPLB/2024/mono.m3u8
 #EXTINF:0,пятница hd
 #EXTGRP:HD
 http://qhdb9try.megogo.xyz/iptv/4WFGPXEW7AHPLB/5031/mono.m3u8
-#EXTINF:0,тнт4
+#EXTINF:0,тнт4 hd
 #EXTGRP:HD
 http://qhdb9try.megogo.xyz/iptv/4WFGPXEW7AHPLB/6370/mono.m3u8
 #EXTINF:0,стс hd

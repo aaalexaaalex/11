@@ -403,7 +403,7 @@ http://99.27.51.147:8080/D17/mono.m3u8
 http://qhdb9try.megogo.xyz/iptv/4WFGPXEW7AHPLB/19199/mono.m3u8
 #EXTINF:0,mcm top
 #EXTGRP:MUSIQUE
-http://7.tvtm.one/ch497/mono.m3u8?token=aaalex.v2_WVi__YWMMKrHniqaK6q1DSWClPExhVUmheX2ROBVDfpR7v91JeVHY_22F1kcuKMhOE9i-mRAug
+https://schoener-fernsehen.com/sf_proxy.php?u=aHR0cDovLzE5My4yNTQuMjQ1LjE2Mi9NQ00vdHJhY2tzLXYxYTEvbW9uby50cy5tM3U4
 #EXTINF:0,mcm top russia
 #EXTGRP:MUSIQUE
 http://qhdb9try.megogo.xyz/iptv/4WFGPXEW7AHPLB/836/mono.m3u8
@@ -416,6 +416,9 @@ https://a-cdn.klowdtv.com/live3/clubbingtv_720p/playlist.m3u8
 #EXTINF:0,cstar
 #EXTGRP:MUSIQUE
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8
+#EXTINF:0,m6music
+#EXTGRP:MUSIQUE
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8
 #EXTINF:0,clubbing tv hd
 #EXTGRP:MUSIQUE
 http://7.tvtm.one/ch524/mono.m3u8?token=aaalex.v2_cLXGLkBqTmS6yGtML93apLsfBacu1E9xtP0DsX0z7BtwMKhB3YiA5sGc7s4fMicLEXHqA2vlAw
@@ -528,6 +531,9 @@ http://streamcdng13-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S27134503/0f
 #EXTINF:0,rtl traffic
 #EXTGRP:MUSICA
 http://streamcdng19-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S38122967/2lyQRIAAGgRR/playlist_video.m3u8
+#EXTINF:0,rtl christmas
+#EXTGRP:MUSICA
+https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S73981353/4CHSxGkb6LG4/playlist.m3u8
 #EXTINF:0,deejay
 #EXTGRP:MUSICA
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/playlist.m3u8

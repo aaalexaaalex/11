@@ -15,6 +15,9 @@ http://107.150.60.122/live/cctv4hd.m3u8
 #EXTINF:0,cctv4Europe
 #EXTGRP:china
 http://88.212.7.11/live/test_cctv_tizen/playlist.m3u8
+#EXTINF:0,cctv4Europe fhd
+#EXTGRP:china
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
 #EXTINF:0,CCTV5Sports
 #EXTGRP:china
 http://107.150.60.122/live/cctv5hd.m3u8
@@ -371,59 +374,20 @@ https://video.detik.com/transtv/smil:transtv.smil/chunklist_shareExt_b744100_sle
 #EXTINF:0,Հ1
 #EXTGRP:AM
 http://88.212.7.11/live/test_armenia/playlist.m3u8
-#EXTINF:0,atv
-#EXTGRP:AM
-http://stream.mcquack.net/36/index.m3u8
-#EXTINF:0,shant
-#EXTGRP:AM
-http://stream.mcquack.net/37/index.m3u8
-#EXTINF:0,kentron
-#EXTGRP:AM
-http://stream.mcquack.net/39/index.m3u8
-#EXTINF:0,ararat
-#EXTGRP:AM
-http://stream.mcquack.net/175/index.m3u8
-#EXTINF:0,premium1
-#EXTGRP:AM
-http://stream.mcquack.net/123/index.m3u8
-#EXTINF:0,aztv
-#EXTGRP:AM
-http://str.yodacdn.net/azertv/video.m3u8
 
-#EXTINF:0,Qazaqstan
-#EXTGRP:KZ
-http://stream.mcquack.net/71/index.m3u8
 #EXTINF:0,Qazaqstan int
 #EXTGRP:KZ
 https://stream8.cinerama.uz/1431/tracks-v1a1/mono.m3u8
-#EXTINF:0,valenta
+#EXTINF:0,Qazaqstan24
 #EXTGRP:KZ
-http://dmi3y-tv.online/hls/region/CH_VALENTAHD_KZN.m3u8
-#EXTINF:0,sport+
-#EXTGRP:KZ
-http://dmi3y-tv.online/hls/CH_SPORT_PLUSHD.m3u8
-#EXTINF:0,7
-#EXTGRP:KZ
-http://stream.mcquack.net/27/index.m3u8
-#EXTINF:0,31
-#EXTGRP:KZ
-http://stream.mcquack.net/388/index.m3u8
-#EXTINF:0,astana
-#EXTGRP:KZ
-http://stream.mcquack.net/28/index.m3u8
-#EXTINF:0,ktk
-#EXTGRP:KZ
-http://stream.mcquack.net/26/index.m3u8
-#EXTINF:0,ntk
-#EXTGRP:KZ
-http://stream.mcquack.net/389/index.m3u8
-#EXTINF:0,qazsport
-#EXTGRP:KZ
-http://stream.mcquack.net/72/index.m3u8
+https://stream8.cinerama.uz/1408/tracks-v1a1/mono.m3u8
 
 #EXTINF:0,ozbekiston24
 #EXTGRP:UZ
 http://stream8.cinerama.uz/1011/tracks-v1a1/playlist.m3u8
+#EXTINF:0,ozbekiston1
+#EXTGRP:UZ
+http://stream8.cinerama.uz/1001/tracks-v1a1/playlist.m3u8
 #EXTINF:0,retro tv
 #EXTGRP:UZ
 http://dmi3y-tv.online/hls/CH_RETROTVHD.m3u8
@@ -469,6 +433,9 @@ https://stream8.cinerama.uz/1217/tracks-v1a1/playlist.m3u8
 #EXTINF:0,muz uz 
 #EXTGRP:UZ
 https://stream8.cinerama.uz/1063/tracks-v1a1/mono.m3u8
+#EXTINF:0,stv muz
+#EXTGRP:UZ
+https://stream8.cinerama.uz/1018/tracks-v1a1/mono.m3u8
 #EXTINF:0,navo
 #EXTGRP:UZ
 https://stream8.cinerama.uz/1008/tracks-v1a1/playlist.m3u8
@@ -1406,13 +1373,13 @@ http://serv25.vintera.tv:8081/test/k16/playlist.m3u8
 #EXTINF:0,саров 24
 #EXTGRP:волга
 http://serv30.vintera.tv:8081/sarov/sarov_stream/playlist.m3u8
-#EXTINF:0,нтс
+#EXTINF:0,новое тв сарова
 #EXTGRP:волга
 http://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R01_OTT_VLG_NN_NTS/playlist.m3u8
 #EXTINF:0,самара 24
 #EXTGRP:волга
 https://rt-vlg-samara-htlive.cdn.ngenix.net/hls/CH_R03_SAMARA24/playlist.m3u8
-#EXTINF:0,самарская губерния 450
+#EXTINF:0,самара 450
 #EXTGRP:волга
 http://live.guberniatv.cdnvideo.ru/guberniatv/guberniatv.sdp/playlist.m3u8
 #EXTINF:0,отр самара

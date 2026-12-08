@@ -144,9 +144,6 @@ https://rt-rtd.rttv.com/dvr/rtdoc/playlist.m3u8
 #EXTINF:0,RT ar
 #EXTGRP:INTER
 https://rt-fra.rttv.com/live/rtarab/playlist.m3u8
-#EXTINF:0,kbs world
-#EXTGRP:INTER
-http://stream8.cinerama.uz/1448/playlist.m3u8
 #EXTINF:0,al jazeera
 #EXTGRP:INTER
 http://88.212.7.11/live/test_aljazeera/playlist.m3u8
@@ -774,24 +771,6 @@ http://7.hls.gd/ch384/mono.m3u8?token=aaalex.v2_-zn_vwkhMTQUlrYCrLjVWKBzx0qb52F5
 #EXTINF:0,еврокино
 #EXTGRP:MOVIE
 http://185.46.16.239:8000/Yevrokino
-#EXTINF:0,viju+tv1000
-#EXTGRP:MOVIE
-https://stream8.cinerama.uz/1058/tracks-v1a1/mono.m3u8
-#EXTINF:0,viju+action
-#EXTGRP:MOVIE
-https://stream8.cinerama.uz/1225/tracks-v1a1/mono.m3u8
-#EXTINF:0,viju+русское
-#EXTGRP:MOVIE
-https://stream8.cinerama.uz/1059/tracks-v1a1/mono.m3u8
-#EXTINF:0,дорама
-#EXTGRP:MOVIE
-https://stream8.cinerama.uz/1273/tracks-v1a1/mono.m3u8
-#EXTINF:0,кинопоказ hd
-#EXTGRP:MOVIE
-https://stream8.cinerama.uz/1057/tracks-v1a1/mono.m3u8
-#EXTINF:0,дом кино
-#EXTGRP:MOVIE
-https://stream8.cinerama.uz/1054/tracks-v1a1/mono.m3u8
 #EXTINF:0,любимое hd
 #EXTGRP:MOVIE
 http://qhdb9try.megogo.xyz/iptv/4WFGPXEW7AHPLB/2106/index.m3u8
@@ -827,7 +806,7 @@ http://176.118.197.101/KinoTvHD/playlist.m3u8
 http://vod.tuva.ru/rusroman/mono.m3u8
 #EXTINF:0,ретро
 #EXTGRP:MOVIE
-http://176.118.197.101/Retro/mono.m3u8?https://stream8.cinerama.uz/1047/tracks-v1a1/mono.m3u8
+http://176.118.197.101/Retro/mono.m3u8
 #EXTINF:0,любимое кино
 #EXTGRP:MOVIE
 http://176.118.197.101/LubimoeKino/mono.m3u8
@@ -866,37 +845,25 @@ http://185.121.1.163:8083/Kinouzhas/index.m3u8
 http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
 #EXTINF:0,наше новое кино
 #EXTGRP:MOVIE
-http://185.121.1.163:8083/NasheNovoeKino/index.m3u8?https://stream8.cinerama.uz/1051/tracks-v1a1/mono.m3u8http://185.46.16.239:8000/Nickelodeon
-#EXTINF:0,родное кино
-#EXTGRP:MOVIE
-https://stream8.cinerama.uz/1052/tracks-v1a1/mono.m3u8
-#EXTINF:0,индийское кино
-#EXTGRP:MOVIE
-https://stream8.cinerama.uz/1060/tracks-v1a1/mono.m3u8
-#EXTINF:0,кинохит
-#EXTGRP:MOVIE
-https://stream8.cinerama.uz/1055/tracks-v1a1/mono.m3u8
-#EXTINF:0,киносерия
-#EXTGRP:MOVIE
-https://stream8.cinerama.uz/1235/tracks-v1a1/mono.m3u8
+http://185.121.1.163:8083/NasheNovoeKino/index.m3u8?http://185.46.16.239:8000/Nickelodeon
 #EXTINF:0,кинокомедия
 #EXTGRP:MOVIE
-http://185.46.16.239:8000/Fox_HD?https://stream8.cinerama.uz/1232/tracks-v1a1/mono.m3u8
+http://185.46.16.239:8000/Fox_HD
 #EXTINF:0,киномикс
 #EXTGRP:MOVIE
-http://185.121.1.163:8083/Kinomiks/index.m3u8?http://185.46.16.239:8000/Fox_Life_HDhttps://stream8.cinerama.uz/1233/tracks-v1a1/mono.m3u8
+http://185.121.1.163:8083/Kinomiks/index.m3u8?http://185.46.16.239:8000/Fox_Life_HD
 #EXTINF:0,киноман
 #EXTGRP:MOVIE
 http://185.121.1.163:8083/Kinoman/index.m3u8
 #EXTINF:0,киносвидание
 #EXTGRP:MOVIE
-http://dmi3y-tv.online/hls/CH_KINOSVIDANIE.m3u8?https://stream8.cinerama.uz/1203/tracks-v1a1/mono.m3u8
+http://dmi3y-tv.online/hls/CH_KINOSVIDANIE.m3u8
 #EXTINF:0,кинопремьера
 #EXTGRP:MOVIE
-http://185.121.1.163:8083/Kinopremyera/index.m3u8?https://stream8.cinerama.uz/1207/tracks-v1a1/mono.m3u8
+http://185.121.1.163:8083/Kinopremyera/index.m3u8
 #EXTINF:0,киносемья
 #EXTGRP:MOVIE
-http://dmi3y-tv.online/hls/CH_KINOSEMIYA.m3u8?https://stream8.cinerama.uz/1234/tracks-v1a1/mono.m3u8
+http://dmi3y-tv.online/hls/CH_KINOSEMIYA.m3u8
 #EXTINF:0,иллюзион+
 #EXTGRP:MOVIE
 http://dmi3y-tv.online/hls/CH_ILLUZION_PLUS.m3u8
@@ -1284,51 +1251,15 @@ http://dmi3y-tv.online/hls/CH_SARAFAN.m3u8
 #EXTINF:0,bridge tv
 #EXTGRP:CABLE
 http://194.143.148.28:8080/RT_DOC/mono.m3u8
-#EXTINF:0,365 дней
-#EXTGRP:CABLE
-https://stream8.cinerama.uz/1242/tracks-v1a1/mono.m3u8
 #EXTINF:0,квн
 #EXTGRP:CABLE
 http://dmi3y-tv.online/hls/CH_KVN.m3u8
-#EXTINF:0,вопросы
-#EXTGRP:CABLE
-https://stream8.cinerama.uz/1429/tracks-v1a1/mono.m3u8
-#EXTINF:0,кухня
-#EXTGRP:CABLE
-https://stream8.cinerama.uz/1236/tracks-v1a1/mono.m3u8
-#EXTINF:0,авто плюс
-#EXTGRP:CABLE
-https://stream8.cinerama.uz/1036/tracks-v1a1/mono.m3u8
-#EXTINF:0,авто 24
-#EXTGRP:CABLE
-https://stream8.cinerama.uz/1430/tracks-v1a1/mono.m3u8
 #EXTINF:0,ностальгия
 #EXTGRP:CABLE
 http://176.118.197.101/Nostalgiya/mono.m3u8
-#EXTINF:0,viju explore
-#EXTGRP:CABLE
-https://stream8.cinerama.uz/1045/tracks-v1a1/mono.m3u8
-#EXTINF:0,viju nature
-#EXTGRP:CABLE
-https://stream8.cinerama.uz/1228/tracks-v1a1/mono.m3u8
-#EXTINF:0,viju history
-#EXTGRP:CABLE
-https://stream8.cinerama.uz/1046/tracks-v1a1/mono.m3u8
-#EXTINF:0,домашние животные
-#EXTGRP:CABLE
-https://stream8.cinerama.uz/1426/tracks-v1a1/mono.m3u8
-#EXTINF:0,усадьба
-#EXTGRP:CABLE
-https://stream8.cinerama.uz/1427/tracks-v1a1/mono.m3u8
-#EXTINF:0,здоровое
-#EXTGRP:CABLE
-https://stream8.cinerama.uz/1428/tracks-v1a1/mono.m3u8
-#EXTINF:0,живи
-#EXTGRP:CABLE
-https://stream8.cinerama.uz/1419/tracks-v1a1/mono.m3u8
 #EXTINF:0,доктор
 #EXTGRP:CABLE
-http://185.46.16.239:8000/Doktor?https://stream8.cinerama.uz/1409/tracks-v1a1/mono.m3u8
+http://185.46.16.239:8000/Doktor
 #EXTINF:0,живая планета
 #EXTGRP:CABLE
 http://185.46.16.239:8000/Zhivaya_Planeta
@@ -1340,13 +1271,7 @@ http://185.46.16.239:8000/Istoriya
 http://dmi3y-tv.online/hls/CH_VREMYA.m3u8
 #EXTINF:0,драйв
 #EXTGRP:CABLE
-https://stream8.cinerama.uz/1421/tracks-v1a1/mono.m3u8?http://185.46.16.239:8000/Drayv
-#EXTINF:0,english club
-#EXTGRP:CABLE
-https://stream8.cinerama.uz/1442/tracks-v1a1/mono.m3u8
-#EXTINF:0,охота и рыбалка
-#EXTGRP:CABLE
-https://stream8.cinerama.uz/1038/tracks-v1a1/mono.m3u8
+http://185.46.16.239:8000/Drayv
 #EXTINF:0,загородная жизнь
 #EXTGRP:CABLE
 http://185.57.68.33/40/mono.m3u8
@@ -1360,15 +1285,9 @@ http://v4.proofix.ru/8tv-russia/tracks-v1a1/mono.m3u8
 #EXTGRP:CABLE
 http://v4.proofix.ru:80/8tv-europe/mono.m3u8
 
-#EXTINF:0,insayt
-#EXTGRP:HD
-https://stream8.cinerama.uz/1416/tracks-v1a1/mono.m3u8
 #EXTINF:0,travel hd
 #EXTGRP:HD
 http://qhdb9try.megogo.xyz/iptv/4WFGPXEW7AHPLB/233/index.m3u8
-#EXTINF:0,приключения hd
-#EXTGRP:HD
-https://stream8.cinerama.uz/1420/tracks-v1a1/mono.m3u8
 #EXTINF:0,моя планета
 #EXTGRP:HD
 http://185.46.16.239:8000/Planeta_HD
@@ -1465,9 +1384,6 @@ http://dmi3y-tv.online/hls/CH_NATIONALGEOGRAPHICWILD.m3u8
 #EXTINF:0,extreme4k
 #EXTGRP:HD
 http://46.53.200.153:7777/play/test_krask1/index.m3u8
-#EXTINF:0,наша сибирь
-#EXTGRP:HD
-https://stream8.cinerama.uz/1424/tracks-v1a1/mono.m3u8
 #EXTINF:0,неизвестная россия
 #EXTGRP:HD
 http://cdn.ntv.ru/unknown_russia/tracks-v1a1/playlist.m3u8
@@ -1546,21 +1462,6 @@ http://rt-mos-htlive.cdn.ngenix.net/hls/CH_R01_TEOTV/variant.m3u8?http://stream.
 #EXTINF:0,мособр тв
 #EXTGRP:HD
 http://retj.educom.ru/mosobrtv/tv1/mono.m3u8
-#EXTINF:0,живи активно
-#EXTGRP:HD
-https://stream8.cinerama.uz/1405/tracks-v1a1/mono.m3u8
-#EXTINF:0,глазами туриста
-#EXTGRP:HD
-https://stream8.cinerama.uz/1423/tracks-v1a1/mono.m3u8
-#EXTINF:0,арсенал
-#EXTGRP:HD
-https://stream8.cinerama.uz/1414/tracks-v1a1/mono.m3u8
-#EXTINF:0,дикая рыбалка
-#EXTGRP:HD
-https://stream8.cinerama.uz/1431/tracks-v1a1/mono.m3u8
-#EXTINF:0,охотник рыболов
-#EXTGRP:HD
-https://stream8.cinerama.uz/1413/tracks-v1a1/mono.m3u8
 
 #EXTINF:0,матч
 #EXTGRP:SPORT
@@ -1610,9 +1511,6 @@ http://185.46.16.239:8000/Eurosport_1
 #EXTINF:0,trace sport hd
 #EXTGRP:SPORT
 https://channels.trace.plus/Traceprod/TRACE_SPORT_STARS_hd/index.m3u8
-#EXTINF:0,trace sport ru
-#EXTGRP:SPORT
-https://stream8.cinerama.uz/1274/tracks-v1a1/mono.m3u8
 #EXTINF:0,real madrid
 #EXTGRP:SPORT
 http://88.212.7.11/live/real_madrid_tv/index.m3u8
@@ -1642,7 +1540,7 @@ http://qhdb9try.megogo.xyz/iptv/4WFGPXEW7AHPLB/10058/mono.m3u8
 http://tv.ttk.mx:9065
 #EXTINF:0,khl
 #EXTGRP:SPORT
-https://stream8.cinerama.uz/1422/tracks-v1a1/mono.m3u8?http://176.118.197.101/KHL/mono.m3u8
+http://176.118.197.101/KHL/mono.m3u8
 #EXTINF:0,bein
 #EXTGRP:SPORT
 http://23.237.104.106:8080/USA_BEIN/mono.m3u8
@@ -1686,21 +1584,9 @@ http://qhdb9try.megogo.xyz/iptv/4WFGPXEW7AHPLB/749/mono.m3u8
 #EXTINF:0,babytime
 #EXTGRP:KIDS-RELIG
 http://qhdb9try.megogo.xyz/iptv/4WFGPXEW7AHPLB/20030/mono.m3u8
-#EXTINF:0,gulli girl
-#EXTGRP:KIDS-RELIG
-https://stream8.cinerama.uz/1445/tracks-v1a1/mono.m3u8
-#EXTINF:0,nickelodeon
-#EXTGRP:KIDS-RELIG
-https://stream8.cinerama.uz/1500/playlist.m3u8
-#EXTINF:0,nicktoons
-#EXTGRP:KIDS-RELIG
-https://stream8.cinerama.uz/1502/playlist.m3u8
-#EXTINF:0,рыжий
-#EXTGRP:KIDS-RELIG
-https://stream8.cinerama.uz/1407/tracks-v1a1/mono.m3u8
 #EXTINF:0,детский
 #EXTGRP:KIDS-RELIG
-http://185.46.16.239:8000/Detskiy?https://stream8.cinerama.uz/1033/tracks-v1a1/mono.m3u8
+http://185.46.16.239:8000/Detskiy
 #EXTINF:0,мульт
 #EXTGRP:KIDS-RELIG
 http://185.46.16.239:8000/Mult
@@ -1710,15 +1596,9 @@ http://185.46.16.239:8000/Mir_24
 #EXTINF:0,ани
 #EXTGRP:KIDS-RELIG
 http://185.46.16.239:8000/Ani
-#EXTINF:0,мама
-#EXTGRP:KIDS-RELIG
-https://stream8.cinerama.uz/1244/tracks-v1a1/mono.m3u8
 #EXTINF:0,в гостях у сказки
 #EXTGRP:KIDS-RELIG
-https://stream8.cinerama.uz/1270/tracks-v1a1/mono.m3u8?http://185.46.16.239:8000/V_gostyakh_u_skazki
-#EXTINF:0,смайл
-#EXTGRP:KIDS-RELIG
-https://stream8.cinerama.uz/1425/tracks-v1a1/mono.m3u8
+http://185.46.16.239:8000/V_gostyakh_u_skazki
 #EXTINF:0,мамонтенок
 #EXTGRP:KIDS-RELIG
 http://sirius.greenhosting.ru/MamontRu/tracks-v1a1/mono.m3u8

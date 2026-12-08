@@ -193,7 +193,7 @@ http://99.27.51.147:8080/M6/index.m3u8
 http://nekmqanm.velstraso.top/iptv/4WFGPXEW7AHPLB/32285/index.m3u8
 #EXTINF:0,W9
 #EXTGRP:FR
-http://nekmqanm.velstraso.top/iptv/4WFGPXEW7AHPLB/32263/index.m3u8
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8
 #EXTINF:0,W9-6
 #EXTGRP:FR
 http://99.27.51.147:8080/W9/index.m3u8
@@ -555,6 +555,9 @@ https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8
 #EXTINF:0,euronews it
 #EXTGRP:IT
 https://cdn-euronews.akamaized.net/live/eds/euronews-it/25085/index.m3u8
+#EXTINF:0,telemontecarlo
+#EXTGRP:IT
+https://stream10.xdevel.com/video17s975955-2173/stream/playlist.m3u8
 #EXTINF:0,super!
 #EXTGRP:IT
 https://StreamCdnG2-495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/chunks_dvr.m3u8
@@ -2456,6 +2459,9 @@ https://pantera1-100GB-cl-movistar.dps.live/airedesantafetv/airedesantafetv.smil
 #EXTINF:0,tv9 cl
 #EXTGRP:ES
 https://unlimited6-cl.dps.live/c9/c9.smil/playlist.m3u8
+#EXTINF:0,tvu inter bo
+#EXTGRP:ES
+https://live.enhdtv.com:8081/8026/tracks-v1a1/mono.m3u8
 #EXTINF:0,super canal
 #EXTGRP:ES
 https://cnn.hostlagarto.com/supercanalhd/playlist.m3u8
@@ -2867,61 +2873,3 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_1080p.m3u8
 #EXTINF:0,euronews gr
 #EXTGRP:TR
 https://cdn-euronews.akamaized.net/live/eds/euronews-el/25068/index.m3u8
-
-#EXTINF:-1,09
-#EXTGRP:IL
-http://stream.mcquack.net/20/index.m3u8
-#EXTINF:-1,KAN 11
-#EXTGRP:IL
-http://stream.mcquack.net/293/index.m3u8
-#EXTINF:-1,Keshet 12
-#EXTGRP:IL
-http://stream.mcquack.net/294/index.m3u8
-#EXTINF:-1,Reshet 13
-#EXTGRP:IL
-http://stream.mcquack.net/295/index.m3u8
-#EXTINF:-1,KAN 14
-#EXTGRP:IL
-http://stream.mcquack.net/454/index.m3u8
-#EXTINF:-1,15
-#EXTGRP:IL
-http://stream.mcquack.net/45/index.m3u8
-#EXTINF:-1,23
-#EXTGRP:IL
-http://stream.mcquack.net/378/index.m3u8
-#EXTINF:-1,24
-#EXTGRP:IL
-http://stream.mcquack.net/42/index.m3u8
-#EXTINF:-1,33
-#EXTGRP:IL
-http://stream.mcquack.net/378/index.m3u8
-#EXTINF:-1,zoom
-#EXTGRP:IL
-http://stream.mcquack.net/377/index.m3u8
-#EXTINF:-1,5 Sport
-#EXTGRP:IL
-http://stream.mcquack.net/41/index.m3u8
-#EXTINF:-1,VIVA Premium
-#EXTGRP:IL
-http://stream.mcquack.net/43/index.m3u8
-#EXTINF:-1,HOP!
-#EXTGRP:IL
-http://stream.mcquack.net/44/index.m3u8
-#EXTINF:-1,Yam Tichoni
-#EXTGRP:IL
-http://stream.mcquack.net/46/index.m3u8
-#EXTINF:-1,Good Life
-#EXTGRP:IL
-http://stream.mcquack.net/47/index.m3u8
-#EXTINF:-1,Knesset
-#EXTGRP:IL
-http://stream.mcquack.net/48/index.m3u8
-#EXTINF:-1,hot zone
-#EXTGRP:IL
-http://stream.mcquack.net/379/index.m3u8
-#EXTINF:-1,yes movies action
-#EXTGRP:IL
-http://stream.mcquack.net/380/index.m3u8
-#EXTINF:-1,hot hbo
-#EXTGRP:IL
-http://stream.mcquack.net/381/index.m3u8

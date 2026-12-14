@@ -3,15 +3,9 @@
 #EXTINF:0,bbc1hd
 #EXTGRP:UK
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
-#EXTINF:0,bbc1 scotlaand
-#EXTGRP:UK
-http://nekmqanm.velstraso.top/iptv/4WFGPXEW7AHPLB/19183/index.m3u8
 #EXTINF:0,bbc2
 #EXTGRP:UK
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8
-#EXTINF:0,bbc2hd
-#EXTGRP:UK
-http://nekmqanm.velstraso.top/iptv/4WFGPXEW7AHPLB/19177/index.m3u8
 #EXTINF:0,bbc nl
 #EXTGRP:UK
 http://nekmqanm.velstraso.top/iptv/4WFGPXEW7AHPLB/19181/index.m3u8
@@ -24,6 +18,12 @@ http://nekmqanm.velstraso.top/iptv/4WFGPXEW7AHPLB/32059/index.m3u8
 #EXTINF:0,itv1/stv
 #EXTGRP:UK
 http://nekmqanm.velstraso.top/iptv/4WFGPXEW7AHPLB/32338/index.m3u8
+#EXTINF:0,comedy central
+#EXTGRP:UK
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central_en/live.livx/playlist.m3u8
+#EXTINF:0,motorvision+
+#EXTGRP:UK
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/motorvision_en/live.livx/playlist.m3u8
 
 #EXTINF:0,nbc
 #EXTGRP:US
@@ -37,6 +37,21 @@ http://41.205.93.154/NICKTOONS/index.m3u8
 #EXTINF:0,bravo
 #EXTGRP:US
 http://41.205.93.154/BRAVO/index.m3u8
+#EXTINF:0,outdoor
+#EXTGRP:US
+http://23.237.104.106:8080/USA_OUTDOOR/index.m3u8
+#EXTINF:0,own
+#EXTGRP:US
+http://23.237.104.106:8080/USA_OWN/index.m3u8
+#EXTINF:0,ion
+#EXTGRP:US
+http://23.237.104.106:8080/USA_ION/index.m3u8
+#EXTINF:0,buzzr
+#EXTGRP:US
+http://23.237.104.106:8080/USA_BUZZR/index.m3u8
+#EXTINF:0,we tv
+#EXTGRP:US
+http://23.237.104.106:8080/USA_WE_TV/index.m3u8
 #EXTINF:0,foodnetwork hd
 #EXTGRP:US
 http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
@@ -49,6 +64,9 @@ http://23.237.104.106:8080/USA_VH1/index.m3u8
 #EXTINF:0,vice
 #EXTGRP:US
 http://23.237.104.106:8080/USA_VICETV/index.m3u8
+#EXTINF:0,cinemax
+#EXTGRP:US
+http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8
 #EXTINF:0,nat geo
 #EXTGRP:US
 http://23.237.104.106:8080/USA_NAT_GEO/index.m3u8
@@ -155,12 +173,18 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u
 #EXTINF:0,France 3 hd
 #EXTGRP:FR
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3/live.livx/playlist.m3u8
+#EXTINF:0,France 3 paca
+#EXTGRP:FR
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3_nice/live.livx/playlist.m3u8
 #EXTINF:0,France 4 hd
 #EXTGRP:FR
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_4/live.livx/playlist.m3u8
 #EXTINF:0,France 5 hd
 #EXTGRP:FR
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_5/live.livx/playlist.m3u8
+#EXTINF:0,France info
+#EXTGRP:FR
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_info/live.livx/playlist.m3u8
 #EXTINF:0,canal+ hd fr
 #EXTGRP:FR
 http://qhdb9try.megogo.xyz/iptv/4WFGPXEW7AHPLB/6007/index.m3u8
@@ -191,18 +215,27 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtl_9/live.livx/playlist.m3u8
 #EXTINF:0,teva
 #EXTGRP:FR
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/teva/live.livx/playlist.m3u8
+#EXTINF:0,breizh
+#EXTGRP:FR
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tv_breizh/live.livx/playlist.m3u8
 #EXTINF:0,serie club
 #EXTGRP:FR
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/serie_club/live.livx/playlist.m3u8
 #EXTINF:0,lcp/senat
 #EXTGRP:FR
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/lcp/live.livx/playlist.m3u8
+#EXTINF:0,my zen
+#EXTGRP:FR
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/myzen_tv/live.livx/playlist.m3u8
 #EXTINF:0,arte
 #EXTGRP:FR
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/arte_fr/live.livx/playlist.m3u8
 #EXTINF:0,automoto
 #EXTGRP:FR
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u8
+#EXTINF:0,science et vie
+#EXTGRP:FR
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/science_et_vie/live.livx/playlist.m3u8
 #EXTINF:0,rmc life
 #EXTGRP:FR
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cherie_25/live.livx/playlist.m3u8
@@ -233,6 +266,9 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8
 #EXTINF:0,action
 #EXTGRP:FR
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8
+#EXTINF:0,sci fi
+#EXTGRP:FR
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/syfy/live.livx/playlist.m3u8
 #EXTINF:0,comedy central
 #EXTGRP:FR
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central/live.livx/playlist.m3u8
@@ -245,9 +281,21 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.
 #EXTINF:0,nicktoons
 #EXTGRP:FR
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nicktoons/live.livx/playlist.m3u8
+#EXTINF:0,nick jr
+#EXTGRP:FR
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon_junior/live.livx/playlist.m3u8
+#EXTINF:0,mgg
+#EXTGRP:FR
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mgg_tv/live.livx/playlist.m3u8
+#EXTINF:0,mangas
+#EXTGRP:FR
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mangas/live.livx/playlist.m3u8
 #EXTINF:0,science et vie
 #EXTGRP:FR
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live//science_et_vie/live.livx/playlist.m3u8
+#EXTINF:0,tv5fbs
+#EXTGRP:FR
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/tv5_monde_fbs/live.livx/playlist.m3u8
 
 #EXTINF:0,Tf1 cm
 #EXTGRP:FR
@@ -439,6 +487,9 @@ http://41.205.93.154/TIPIK/index.m3u8
 #EXTINF:-1,la trois
 #EXTGRP:BE
 http://82.64.27.86:3000/T-0-10-3
+#EXTINF:-1,ab1
+#EXTGRP:BE
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ab1/live.livx/playlist.m3u8
 #EXTINF:-1,brf
 #EXTGRP:BE
 http://82.64.27.86:3000/T-0-10-4
@@ -482,6 +533,12 @@ https://streaming.meteonews.net/hls/stream.m3u8
 #EXTINF:0,musig24
 #EXTGRP:CH
 https://tv.musig24.tv/hls/0/stream.m3u8
+#EXTINF:0,srf info
+#EXTGRP:CH
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/srf_info/live.livx/playlist.m3u8
+#EXTINF:0,rtl2ch
+#EXTGRP:CH
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtlzwei_ch/live.livx/playlist.m3u8
 #EXTINF:0,dbm
 #EXTGRP:CH
 http://dbmtv.vedge.infomaniak.com/livecast/dbmtv/playlist.m3u8
@@ -518,19 +575,22 @@ http://funlive.vedge.infomaniak.com/livecast/funlive/main.m3u8
 http://88.212.7.11/live/test_rai_uno_tizen/playlist.m3u8
 #EXTINF:0,Rai 2 hd
 #EXTGRP:IT
-http://nekmqanm.velstraso.top/iptv/4WFGPXEW7AHPLB/19082/index.m3u8
+http://102.129.186.182:81/rai2/index.m3u8
 #EXTINF:0,rai news24
 #EXTGRP:IT
 https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8
 #EXTINF:0,RAI 3 HD
 #EXTGRP:IT
 http://88.212.7.11/live/test_rai_tre_tizen/playlist.m3u8
+#EXTINF:0,RAI 3
+#EXTGRP:IT
+http://102.129.186.182:81/rai3/index.m3u8
 #EXTINF:0,RAI sport
 #EXTGRP:IT
 http://qhdb9try.megogo.xyz/iptv/4WFGPXEW7AHPLB/19106/index.m3u8
-#EXTINF:0,RAI gulp
+#EXTINF:0,RAI yoyo
 #EXTGRP:IT
-http://qhdb9try.megogo.xyz/iptv/4WFGPXEW7AHPLB/19092/index.m3u8
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_yoyo/live.livx/playlist.m3u8
 #EXTINF:0,italia1
 #EXTGRP:IT
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/italia_1/live.livx/playlist.m3u8
@@ -540,6 +600,12 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rete_4/live.livx/playlist.m3u8
 #EXTINF:0,canale5
 #EXTGRP:IT
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/canale_5/live.livx/playlist.m3u8
+#EXTINF:0,mediaset extra
+#EXTGRP:IT
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mediaset_extra/live.livx/playlist.m3u8
+#EXTINF:0,vatican media
+#EXTGRP:IT
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/vatican_media_europa/live.livx/playlist.m3u8
 #EXTINF:0,rsi la1
 #EXTGRP:IT
 http://102.129.186.182:81/rsi1/index.m3u8
@@ -551,7 +617,7 @@ http://102.129.186.182:81/rsi2/index.m3u8
 https://d3k8wzt41aflvx.cloudfront.net/TGCOM24/Live.m3u8
 #EXTINF:0,tv2000
 #EXTGRP:IT
-https://hls-live-tv2000.akamaized.net/hls/live/2028510/tv2000/master.m3u8
+http://102.129.186.182:81/tv2000/index.m3u8
 #EXTINF:0,RAI4
 #EXTGRP:IT
 http://102.129.186.182:81/rai4/index.m3u8
@@ -585,6 +651,12 @@ http://102.129.186.182:81/realtime/index.m3u8
 #EXTINF:0,top crime
 #EXTGRP:IT
 http://102.129.186.182:81/topcrime/index.m3u8
+#EXTINF:0,dmax
+#EXTGRP:IT
+http://102.129.186.182:81/dmax/index.m3u8
+#EXTINF:0,giallo
+#EXTGRP:IT
+http://102.129.186.182:81/giallo/index.m3u8
 #EXTINF:0,comedy central
 #EXTGRP:IT
 http://102.129.186.182:81/comedy/index.m3u8
@@ -614,7 +686,16 @@ http://102.129.186.182:81/milan/index.m3u8
 http://102.129.186.182:81/lazio/index.m3u8
 #EXTINF:0,inter
 #EXTGRP:IT
-http://102.129.186.182:81/inter/index.m3u8?https://d3k8wzt41aflvx.cloudfront.net/INTERTV/Live.m3u8
+http://102.129.186.182:81/inter/index.m3u8
+#EXTINF:0,k2
+#EXTGRP:IT
+http://93.49.98.215:55555/K2
+#EXTINF:0,frisbee
+#EXTGRP:IT
+http://93.49.98.215:55555/frisbee
+#EXTINF:0,food network
+#EXTGRP:IT
+http://93.49.98.215:55555/Food Network
 #EXTINF:0,bike
 #EXTGRP:IT
 https://streamcdnb4-018e1901ad234f04ae16388eda6778e5.msvdn.net/live/S94763187/reFXDHQfBndw/playlist.m3u8
@@ -630,36 +711,21 @@ https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8
 #EXTINF:0,euronews it
 #EXTGRP:IT
 https://cdn-euronews.akamaized.net/live/eds/euronews-it/25085/index.m3u8
-#EXTINF:0,telemontecarlo
+#EXTINF:0,telemontecarloⓋ
 #EXTGRP:IT
 https://stream10.xdevel.com/video17s975955-2173/stream/playlist.m3u8
 #EXTINF:0,super!
 #EXTGRP:IT
 https://StreamCdnG2-495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/chunks_dvr.m3u8
-#EXTINF:0,giallo
-#EXTGRP:IT
-https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/GIALLO/CMAF/index.m3u8
 #EXTINF:0,nove
 #EXTGRP:IT
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/NOVE/CMAF/index.m3u8
-#EXTINF:0,real time
-#EXTGRP:IT
-https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8
-#EXTINF:0,dmax
-#EXTGRP:IT
-https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DMAX/CMAF/index.m3u8
 #EXTINF:0,senato
 #EXTGRP:IT
 https://senato-live.morescreens.com/SENATO_1_001/playlist.m3u8
 #EXTINF:0,grjngoⓋ
 #EXTGRP:IT
 https://e5f682608a9344b48223fc78572404d9.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/Samsung-it_GrjngoFilmWestern/playlist.m3u8
-#EXTINF:0,westernⓋ
-#EXTGRP:IT
-https://amg02512-amg02512c8-samsung-it-5139.playouts.now.amagi.tv/playlist/amg02512-nexodigital-westerntime-samsungit/playlist.m3u8
-#EXTINF:0,la7hd
-#EXTGRP:IT
-https://d1chghleocc9sm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-evfku205gqrtf/Live.m3u8?https://ilglobotv-live.akamaized.net/channels/La7Italia/Live.m3u8
 #EXTINF:0,sky cinema stories
 #EXTGRP:IT
 http://qhdb9try.megogo.xyz/iptv/4WFGPXEW7AHPLB/19096/index.m3u8
@@ -1132,6 +1198,13 @@ http://185.227.34.179:8080/axn-black/index.m3u8
 #EXTINF:0,axn white
 #EXTGRP:PL
 http://185.227.34.179:8080/axn-white/index.m3u8
+#EXTINF:0,jim jam
+#EXTGRP:PL
+http://185.227.34.179:8080/jimjam/index.m3u8
+#EXTINF:0,disney hd
+#EXTGRP:PL
+http://185.227.34.179:8080/disney-channel-hd/index.m3u8
+
 #EXTINF:0,euronews pl
 #EXTGRP:PL
 https://cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8
@@ -1240,6 +1313,18 @@ http://88.212.7.11/live/test_hr_tizen/playlist.m3u8
 #EXTGRP:DE
 http://88.212.7.11/live/test_br_tizen/playlist.m3u8
 
+#EXTINF:0,zdf
+#EXTGRP:DE
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdf/live.livx/playlist.m3u8
+#EXTINF:0,zdf info
+#EXTGRP:DE
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfinfo/live.livx/playlist.m3u8
+#EXTINF:0,zdf neo
+#EXTGRP:DE
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfneo/live.livx/playlist.m3u8
+#EXTINF:0,sport1
+#EXTGRP:DE
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/sport1/live.livx/playlist.m3u8
 #EXTINF:0,welt
 #EXTGRP:DE
 http://88.212.7.11/live/test_welt_tizen/playlist.m3u8?https://s6.hopslan.com/n24X/index.m3u8
@@ -1817,6 +1902,12 @@ http://88.212.15.27/live/test_sport1_25p/playlist.m3u8
 #EXTINF:0,sport 2
 #EXTGRP:CZ-SK
 http://88.212.7.11/live/test_sport_2/playlist.m3u8
+#EXTINF:0,eurosport 1
+#EXTGRP:CZ-SK
+http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8
+#EXTINF:0,eurosport 2
+#EXTGRP:CZ-SK
+http://88.212.7.14/live/test_esp2_hevc_tizen/playlist.m3u8
 #EXTINF:0,sporty
 #EXTGRP:CZ-SK
 http://88.212.7.11/live/sporty_tv/index.m3u8
@@ -2378,6 +2469,9 @@ https://stream.streaming4u.hu/ObudaTV/index.m3u8
 #EXTGRP:HU
 https://stream.streaming4u.hu/TriMedioTV/index.m3u8
 
+#EXTINF:0,tve Europe
+#EXTGRP:ES
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tve/live.livx/playlist.m3u8
 #EXTINF:0,la 1
 #EXTGRP:ES
 http://qhdb9try.megogo.xyz/iptv/4WFGPXEW7AHPLB/31826/index.m3u8
@@ -2504,24 +2598,33 @@ https://video.telesafor.com/hls/video.m3u8
 #EXTINF:0,nortevision
 #EXTGRP:ES
 http://amaru.dyndns.org:8870/0.m3u8
-#EXTINF:0,a7 do
-#EXTGRP:ES
-https://183.bozztv.com/ssh101/ssh101/a7tvjarabacoa/playlist.m3u8
 #EXTINF:0,makao rtv do
 #EXTGRP:ES
 https://live.obslivestream.com/makaomux/tracks-v1a1/playlist.m3u8
-#EXTINF:0,latele py
+#EXTINF:0,canal pro py
 #EXTGRP:ES
-https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?admin=tvaccion
-#EXTINF:0,monterrey
+https://www.desde-paraguay.com/pro.m3u8
+#EXTINF:0,tvs py
+#EXTGRP:ES
+https://stmv6.voxtvhd.com.br/tvs/tvs/playlist.m3u8
+#EXTINF:0,rcc py
+#EXTGRP:ES
+https://copacoradios.desdeparaguay.net/rcctv/rcctv/playlist.m3u8?admin=nacion
+#EXTINF:0,caritas py
+#EXTGRP:ES
+https://rds3gen.desdeparaguay.net/caritastv/caritastv/chunklist.m3u8
+#EXTINF:0,adn not mx
+#EXTGRP:ES
+https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
+#EXTINF:0,monterrey mx
 #EXTGRP:ES
 http://mdstrm.com/live-stream-playlist/57b4dbf5dbbfc8f16bb63ce1.m3u8
-#EXTINF:0,tele ritmo
+#EXTINF:0,tele ritmo mx
 #EXTGRP:ES
 http://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8
-#EXTINF:0,tv8 mx
+#EXTINF:0,aire mx
 #EXTGRP:ES
-https://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8
+https://mdstrm.com/live-stream-playlist/6931a0eb06778645348008e0.m3u8
 #EXTINF:0,melinkana cl
 #EXTGRP:ES
 https://v1.tustreaming.cl/melinkana/index.m3u8
@@ -2537,15 +2640,27 @@ https://unlimited6-cl.dps.live/atv/atv.smil/playlist.m3u8
 #EXTINF:0,rcn novelas cl
 #EXTGRP:ES
 https://stream1.bitred.cl/rcn-novelas/index.m3u8
-#EXTINF:0,rtn ar
-#EXTGRP:ES
-https://media.neuquen.gov.ar/rtn/television/chunklist_w117321693.m3u8
-#EXTINF:0,santa fe ar
-#EXTGRP:ES
-https://pantera1-100GB-cl-movistar.dps.live/airedesantafetv/airedesantafetv.smil/playlist.m3u8
 #EXTINF:0,tv9 cl
 #EXTGRP:ES
 https://unlimited6-cl.dps.live/c9/c9.smil/playlist.m3u8
+#EXTINF:0,tv usach cl
+#EXTGRP:ES
+https://stv4.janus.cl/playlist/stream.m3u8
+#EXTINF:0,el trece ar
+#EXTGRP:ES
+https://livetrx01.vodgc.net/eltrecetv/index.m3u8
+#EXTINF:0,argentinisima ar
+#EXTGRP:ES
+https://stream1.sersat.com/hls/argentinisima.m3u8
+#EXTINF:0,rtn ar
+#EXTGRP:ES
+https://media.neuquen.gov.ar/rtn/television/chunklist_w117321693.m3u8
+#EXTINF:0,perfil ar
+#EXTGRP:ES
+https://unlimited1-buenosaires.dps.live/perfiltv/perfiltv.smil/playlist.m3u8
+#EXTINF:0,santa fe ar
+#EXTGRP:ES
+https://pantera1-100GB-cl-movistar.dps.live/airedesantafetv/airedesantafetv.smil/playlist.m3u8
 #EXTINF:0,tvu inter bo
 #EXTGRP:ES
 https://live.enhdtv.com:8081/8026/tracks-v1a1/mono.m3u8
@@ -2556,6 +2671,9 @@ https://cnn.hostlagarto.com/supercanalhd/playlist.m3u8
 #EXTGRP:ES
 http://vcp1.myplaytv.com/promar/promar/playlist.m3u8
 
+#EXTINF:0,rtp mundo
+#EXTGRP:PT
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/rtp_internacional/live.livx/playlist.m3u8
 #EXTINF:0,porto canal
 #EXTGRP:PT
 https://pull-live-156-1.global.ssl.fastly.net/pc5865dc25400thmb-ea6bf03b14fa318f7133/smil:pc1-jhrgyuoqe5865db-68tkgb14fa318f7133f03.smil/playlist.m3u8
@@ -2595,9 +2713,15 @@ http://200.194.238.229:8383/live/urbandocs/playlist.m3u8
 #EXTINF:0,urbankids
 #EXTGRP:PT
 http://200.194.238.229:8383/live/urbankids/playlist.m3u8
+#EXTINF:0,rede minas
+#EXTGRP:PT
+https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/chunklist_w115990305_b2771072.m3u8
 #EXTINF:0,rede
 #EXTGRP:PT
 http://170.83.16.50/REDE_TV/index.m3u8
+#EXTINF:0,band
+#EXTGRP:PT
+http://170.84.165.204/BAND_HD/index.m3u8
 #EXTINF:0,futura
 #EXTGRP:PT
 http://170.83.16.50/FUTURA/index.m3u8
@@ -2616,6 +2740,21 @@ http://170.83.16.50:80/TOONCAST/index.m3u8
 #EXTINF:0,woohoo
 #EXTGRP:PT
 http://170.83.16.50/WOOHOO/index.m3u8
+#EXTINF:0,a&e
+#EXTGRP:PT
+http://170.83.16.50/AeE/index.m3u8
+#EXTINF:0,justica
+#EXTGRP:PT
+http://170.83.16.50/TV_JUSTICA/index.m3u8
+#EXTINF:0,senado
+#EXTGRP:PT
+http://170.83.16.50/TV_SENADO/index.m3u8
+#EXTINF:0,cancao nova
+#EXTGRP:PT
+http://170.83.16.50:80/CANCAO_NOVA/index.m3u8
+#EXTINF:0,evangelizar
+#EXTGRP:PT
+http://170.83.16.50/TV_EVANGELIZAR/index.m3u8
 #EXTINF:0,cultura fast
 #EXTGRP:PT
 https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8
@@ -2650,6 +2789,9 @@ http://77.46.130.252:99/maxsport1
 #EXTINF:0,city tv
 #EXTGRP:BG
 https://tv.city.bg/play/tshls/citytv/2.m3u8
+#EXTINF:0,999
+#EXTGRP:BG
+https://x.dnet.bg/n/999/index.m3u8
 #EXTINF:0,code fashion
 #EXTGRP:BG
 https://cdn2.invivo.bg/Codefashion_5500/tracks-v1a1/mono.m3u8
@@ -3010,6 +3152,18 @@ https://cdn-euronews.akamaized.net/live/eds/euronews-el/25068/index.m3u8
 #EXTINF:0,music il
 #EXTGRP:IL
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/music_il/live.livx/playlist.m3u8
+#EXTINF:0,one1
+#EXTGRP:IL
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_1/live.livx/playlist.m3u8
+#EXTINF:0,one2
+#EXTGRP:IL
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_2/live.livx/playlist.m3u8
+#EXTINF:0,one doco
+#EXTGRP:IL
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_doco/live.livx/playlist.m3u8
+#EXTINF:0,one edge
+#EXTGRP:IL
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_edge/live.livx/playlist.m3u8
 #EXTINF:0,sport5
 #EXTGRP:IL
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8
@@ -3019,21 +3173,84 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/play
 #EXTINF:0,sport5 gold
 #EXTGRP:IL
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8
+#EXTINF:0,sport5 max
+#EXTGRP:IL
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_max/live.livx/playlist.m3u8
+#EXTINF:0,sport5 starz
+#EXTGRP:IL
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8
 #EXTINF:0,sport5 4k
 #EXTGRP:IL
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8
 #EXTINF:0,ch9
 #EXTGRP:IL
 https://n-121-5.il.cdn-redge.media/livehls/oil/freetv/live/ch9/live.livx/playlist.m3u8
-#EXTINF:0,tv10
+#EXTINF:0,tv10economy
 #EXTGRP:IL
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/channel10/live.livx/playlist.m3u8
+#EXTINF:0,tv12keshet
+#EXTGRP:IL
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/keshet_12/live.livx/playlist.m3u8
 #EXTINF:0,tv14
 #EXTGRP:IL
 https://n-121-5.il.cdn-redge.media/livehls/oil/ch14/live/ch14/live.livx/playlist.m3u8
 #EXTINF:0,tv16
 #EXTGRP:IL
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/channel16/live.livx/playlist.m3u8
+#EXTINF:0,tv24
+#EXTGRP:IL
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/music24/live.livx/playlist.m3u8
+#EXTINF:0,beautyz
+#EXTGRP:IL
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/beautyz/live.livx/playlist.m3u8
+#EXTINF:0,foody
+#EXTGRP:IL
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/foody/live.livx/playlist.m3u8
+#EXTINF:0,feel good
+#EXTGRP:IL
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8
+#EXTINF:0,viva plus
+#EXTGRP:IL
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva_plus/live.livx/playlist.m3u8
+#EXTINF:0,viva
+#EXTGRP:IL
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva/live.livx/playlist.m3u8
+#EXTINF:0,daily drama
+#EXTGRP:IL
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/daily_drama/live.livx/playlist.m3u8
+#EXTINF:0,a+
+#EXTGRP:IL
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/a_plus/live.livx/playlist.m3u8
+#EXTINF:0,fomo
+#EXTGRP:IL
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/fomo/live.livx/playlist.m3u8
+#EXTINF:0,logi
+#EXTGRP:IL
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/logi/live.livx/playlist.m3u8
+#EXTINF:0,junior
+#EXTGRP:IL
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/junior/live.livx/playlist.m3u8
+#EXTINF:0,pele
+#EXTGRP:IL
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/hop_pele/live.livx/playlist.m3u8
+#EXTINF:0,kids tv
+#EXTGRP:IL
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/kids_channel/live.livx/playlist.m3u8
+#EXTINF:0,yalduti
+#EXTGRP:IL
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/yalduti/live.livx/playlist.m3u8
+#EXTINF:0,yalduti songs
+#EXTGRP:IL
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/yalduti_songs/live.livx/playlist.m3u8
+#EXTINF:0,yoyo
+#EXTGRP:IL
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/yoyo/live.livx/playlist.m3u8
+#EXTINF:0,knesset
+#EXTGRP:IL
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/kneset/live.livx/playlist.m3u8
+#EXTINF:0,israel netw
+#EXTGRP:IL
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/the_israeli_network/live.livx/playlist.m3u8
 #EXTINF:0,tv99
 #EXTGRP:IL
 https://live.wcdn.co.il/ulpan/prog_index.m3u8

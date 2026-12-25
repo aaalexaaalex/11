@@ -1351,7 +1351,7 @@ https://cdn-euronews.akamaized.net/live/eds/euronews-de/25027/index.m3u8
 https://rt-fra.rttv.com/live/rtdeutsch/playlist.m3u8
 #EXTINF:0,orf 1 at
 #EXTGRP:DE
-http://88.212.7.11/live/test_orf_eins_tizen/playlist.m3u8
+https://test02.mdn.ors.at/orf/orf1/qxa/orf1.m3u8?http://88.212.7.11/live/test_orf_eins_tizen/playlist.m3u8
 #EXTINF:0,orf 2 at
 #EXTGRP:DE
 http://88.212.7.11/live/test_orf_zwei_tizen/playlist.m3u8

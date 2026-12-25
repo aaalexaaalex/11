@@ -118,6 +118,9 @@ https://blacknewschannel-xumo-us.amagi.tv/playlist.m3u8
 #EXTINF:0,tvs classic movies
 #EXTGRP:US
 https://rpn.bozztv.com/gusa/gusa-tvsclassicmovies/index.m3u8
+#EXTINF:0,america funny video
+#EXTGRP:US
+https://linear-12.frequency.stream/dist/plex/12/hls/master/playlist.m3u8
 #EXTINF:0,revry
 #EXTGRP:US
 https://linear-43.frequency.stream/dist/galxy/43/hls/master/playlist.m3u8
@@ -453,7 +456,7 @@ https://1494836162.rsc.cdn77.org/LS-PRG-59570-1/tracks-v1a1/mono.m3u8
 #EXTINF:0,africa news
 #EXTGRP:FR
 https://cdn-euronews.akamaized.net/live/eds/africanews-fr/25050/index.m3u8
-#EXTINF:0,tma caraibes
+#EXTINF:0,tma caraibes gp
 #EXTGRP:FR
 http://hls.tmacaraibes.com/live/index.m3u8
 #EXTINF:0,medi1
@@ -465,10 +468,13 @@ https://africa24sport.vedge.infomaniak.com/livecast/africa24sport/manifest.m3u8
 #EXTINF:0,africa 24
 #EXTGRP:FR
 https://edge11.vedge.infomaniak.com/livecast/ik:africa24/chunklist_w1828288673.m3u8
-#EXTINF:0,mm tv
+#EXTINF:0,mm cd
 #EXTGRP:FR
 http://102.132.19.90:8080/MY-MEDIA/index.m3u8
 #EXTINF:0,kalac tv
+#EXTGRP:FR
+https://video1.getstreamhosting.com:1936/8055/8055/playlist.m3u8
+#EXTINF:0,kajou ht
 #EXTGRP:FR
 https://kalactv.vedge.infomaniak.com/livecast/kalactv/playlist.m3u8
 
@@ -2071,6 +2077,9 @@ https://tv.rtv-niksic.me/hls/stream.m3u8
 #EXTINF:0,slavonska hr
 #EXTGRP:RS
 http://89.201.163.244:8080/hls/hdmi.m3u8
+#EXTINF:0,cmc hr
+#EXTGRP:RS
+https://stream.cmctv.hr:49998/cmc/live.m3u8
 
 #EXTINF:0,m1
 #EXTGRP:HU
@@ -2468,6 +2477,34 @@ https://stream.streaming4u.hu/ObudaTV/index.m3u8
 #EXTINF:0,trimedio bp
 #EXTGRP:HU
 https://stream.streaming4u.hu/TriMedioTV/index.m3u8
+
+#EXTINF:-1,filmbox hits
+#EXTGRP:RO
+https://nosignal1.antenaplay.ro/hls/fb-comedy-hd/index.m3u8
+#EXTINF:-1,filmbox one
+#EXTGRP:RO
+https://nosignal1.antenaplay.ro/hls/fb-one-sd/index.m3u8
+#EXTINF:-1,filmbox love&crime
+#EXTGRP:RO
+https://nosignal1.antenaplay.ro/hls/fb-love-and-crime-sd/index.m3u8
+#EXTINF:-1,filmbox festival
+#EXTGRP:RO
+https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8
+#EXTINF:-1,fightbox
+#EXTGRP:HU
+https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
+#EXTINF:0,tv a7
+#EXTGRP:RO
+https://a7tvlive.ro/A7TV/A7TV/playlist.m3u8
+#EXTINF:0,tv7music
+#EXTGRP:RO
+https://live.tele7music.ro/hls/stream/index.m3u8
+#EXTINF:0,tv fxnet
+#EXTGRP:RO
+https://streamlov.alsolnet.com/radiofxnet/live/playlist.m3u8
+#EXTINF:0,iasi
+#EXTGRP:RO
+https://tv.streambox.ro/hls/itv/index.m3u8
 
 #EXTINF:0,tve Europe
 #EXTGRP:ES
@@ -2895,19 +2932,6 @@ https://webtvstream.bhtelecom.ba/smetovi_cam.m3u8
 #EXTINF:0,gorazde
 #EXTGRP:BA
 https://webtvstream.bhtelecom.ba/gorazde_cam.m3u8
-
-#EXTINF:0,tv a7
-#EXTGRP:RO
-https://a7tvlive.ro/A7TV/A7TV/playlist.m3u8
-#EXTINF:0,tv7music
-#EXTGRP:RO
-https://live.tele7music.ro/hls/stream/index.m3u8
-#EXTINF:0,tv fxnet
-#EXTGRP:RO
-https://streamlov.alsolnet.com/radiofxnet/live/playlist.m3u8
-#EXTINF:0,iasi
-#EXTGRP:RO
-https://tv.streambox.ro/hls/itv/index.m3u8
 
 #EXTINF:0,euronews alb
 #EXTGRP:AL

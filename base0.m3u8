@@ -35,9 +35,6 @@ http://qhdb9try.megogo.xyz/iptv/4WFGPXEW7AHPLB/20083/mono.m3u8
 #EXTINF:0,rtvi
 #EXTGRP:NEWS
 http://7.hls.gd/ch100/mono.m3u8?token=aaalex.v2_e-7U2RdUIx_skf5tSbkAQDkUVYVLNvkmOJqOLEotzyq2CJICwjf2-2R4xXRothwHihOu0wGztg
-#EXTINF:0,9 канал
-#EXTGRP:NEWS
-http://qhdb9try.megogo.xyz/iptv/4WFGPXEW7AHPLB/2374/mono.m3u8
 #EXTINF:0,настоящее время
 #EXTGRP:NEWS
 http://88.212.7.11/live/test_current_time_atktv/playlist.m3u8
@@ -422,67 +419,67 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlis
 #EXTINF:0,clubbing tv hd
 #EXTGRP:MUSIQUE
 http://7.tvtm.one/ch524/mono.m3u8?token=aaalex.v2_cLXGLkBqTmS6yGtML93apLsfBacu1E9xtP0DsX0z7BtwMKhB3YiA5sGc7s4fMicLEXHqA2vlAw
-#EXTINF:0,trace inter
+#EXTINF:0,trace interⓋ
 #EXTGRP:MUSIQUE
 https://channels.trace.plus/Traceprod/URBAN_INTER_hd/index.m3u8
-#EXTINF:0,trace france
+#EXTINF:0,trace franceⓋ
 #EXTGRP:MUSIQUE
 http://channels.trace.plus/Traceprod/URBAN_FR_hd.m3u8
-#EXTINF:0,trace afric
+#EXTINF:0,trace africⓋ
 #EXTGRP:MUSIQUE
 https://channels.trace.plus/Traceprod/URBAN_AFRIC_FR_hd/index.m3u8
-#EXTINF:0,trace latina
+#EXTINF:0,trace latinaⓋ
 #EXTGRP:MUSIQUE
 http://amg01131-tracetv-tracelatina-glewed-vtnk7.amagi.tv/playlist.m3u8
-#EXTINF:0,trace vanilla
+#EXTINF:0,trace vanillaⓋ
 #EXTGRP:MUSIQUE
 http://channels.trace.plus/Traceprod/VANILLA_hd.m3u8
-#EXTINF:0,trace teranga
+#EXTINF:0,trace terangaⓋ
 #EXTGRP:MUSIQUE
 http://channels.trace.plus/Traceprod/TERANGA_hd.m3u8
-#EXTINF:0,trace caribbean
+#EXTINF:0,trace caribbeanⓋ
 #EXTGRP:MUSIQUE
 http://channels.trace.plus/Traceprod/CARIBBEAN_hd.m3u8
-#EXTINF:0,trace mboa
+#EXTINF:0,trace mboaⓋ
 #EXTGRP:MUSIQUE
 http://channels.trace.plus/Traceprod/MBOA_hd/.m3u8
-#EXTINF:0,trace jama
+#EXTINF:0,trace jamaⓋ
 #EXTGRP:MUSIQUE
 http://channels.trace.plus/Traceprod/JAMA_hd.m3u8
-#EXTINF:0,trace naija
+#EXTINF:0,trace naijaⓋ
 #EXTGRP:MUSIQUE
 http://channels.trace.plus/Traceprod/NAIJA_hd.m3u8
-#EXTINF:0,trace toca
+#EXTINF:0,trace tocaⓋ
 #EXTGRP:MUSIQUE
 http://channels.trace.plus/Traceprod/TOCA_hd.m3u8
-#EXTINF:0,trace mziki
+#EXTINF:0,trace mzikiⓋ
 #EXTGRP:MUSIQUE
 http://channels.trace.plus/Traceprod/MZIKI_hd.m3u8
-#EXTINF:0,trace ayiti
+#EXTINF:0,trace ayitiⓋ
 #EXTGRP:MUSIQUE
 http://channels.trace.plus/Traceprod/AYITI_hd.m3u8
-#EXTINF:0,trace kitoko
+#EXTINF:0,trace kitokoⓋ
 #EXTGRP:MUSIQUE
 http://channels.trace.plus/Traceprod/KITOKO_hd.m3u8
-#EXTINF:0,trace muzika
+#EXTINF:0,trace muzikaⓋ
 #EXTGRP:MUSIQUE
 http://channels.trace.plus/Traceprod/MUZIKA_hd.m3u8
-#EXTINF:0,trace vanilla
+#EXTINF:0,trace vanillaⓋ
 #EXTGRP:MUSIQUE
 http://channels.trace.plus/Traceprod/VANILLA_hd.m3u8
-#EXTINF:0,trace brazil
+#EXTINF:0,trace brazilⓋ
 #EXTGRP:MUSIQUE
 http://channels.trace.plus/Traceprod/BRAZIL_hd/.m3u8
-#EXTINF:0,trace gospel fr
+#EXTINF:0,trace gospel frⓋ
 #EXTGRP:MUSIQUE
 http://channels.trace.plus/Traceprod/GOSPEL_FR_hd/.m3u8
-#EXTINF:0,trace gospel easth africa&nigeria
+#EXTINF:0,trace gospel easth africa&nigeriaⓋ
 #EXTGRP:MUSIQUE
 https://channels.trace.plus/Traceprod/GOSPEL_ROA_hd/index.m3u8
-#EXTINF:0,trace gospel southern afr
+#EXTINF:0,trace gospel southern afrⓋ
 #EXTGRP:MUSIQUE
 https://channels.trace.plus/Traceprod/GOSPEL_SA_hd/index.m3u8
-#EXTINF:0,trace uk
+#EXTINF:0,trace ukⓋ
 #EXTGRP:MUSIQUE
 http://amg01131-tracetv-amg01131c5-plex-us-4388.playouts.now.amagi.tv/ts-us-w2-n1/playlist/amg01131-tracetvfast-traceuk-plexus/playlist.m3u8
 #EXTINF:0,dbm tv
@@ -495,7 +492,7 @@ http://stream.ecable.tv/afrobeats/mono.m3u8
 #EXTINF:0,radio italia
 #EXTGRP:MUSICA
 http://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/stream03/streamPlaylist.m3u8
-#EXTINF:0,taormina sc
+#EXTINF:0,taorminaⓋ
 #EXTGRP:MUSICA
 https://stream2.xdevel.com/video1s3-7/stream/playlist.m3u8
 #EXTINF:0,m2o
@@ -879,6 +876,9 @@ http://dmi3y-tv.online/hls/CH_RUSSKIY_ILLUZION.m3u8
 #EXTINF:0,телекафе
 #EXTGRP:MOVIE
 http://dmi3y-tv.online/hls/CH_TELEKAFE.m3u8
+#EXTINF:0,смотрим классика
+#EXTGRP:MOVIE
+https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8
 #EXTINF:0,нтв хит
 #EXTGRP:MOVIE
 http://178.134.1.158:8081/ntvhit/index.m3u8
@@ -1264,8 +1264,10 @@ http://hlsstr04.svc.iptv.rt.ru/hls/CH_2X2_7/variant.m3u8
 https://live-echotv.cdnvideo.ru/echotv/echotv.sdp/tracks-v1a1/mono.ts.m3u8?hls_proxy_host=b0c143d388b8ad16aba06be96e6d5edd
 #EXTINF:0,art
 #EXTGRP:CABLE
-http://5.188.
 http://185.23.80.23:8080/ART/index.m3u8
+#EXTINF:0,мужской
+#EXTGRP:CABLE
+https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
 #EXTINF:0,моя планета
 #EXTGRP:CABLE
 http://5.188.221.43:8080/play/moya_planeta

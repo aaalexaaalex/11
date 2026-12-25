@@ -324,6 +324,39 @@ https://cohauw9bgpvod.vcdn.cloud/httv1/index.m3u8
 #EXTINF:0,fortune myanmar
 #EXTGRP:viet
 http://103.215.194.93:8282/hls/fortunetv/vmix.m3u8
+#EXTINF:0,history
+#EXTGRP:viet
+https://freem3u.xyz/api/live/play.m3u8?vid=180
+#EXTINF:0,htv2
+#EXTGRP:viet
+https://freem3u.xyz/api/live/play.m3u8?vid=191
+#EXTINF:0,htv3
+#EXTGRP:viet
+https://freem3u.xyz/api/live/play.m3u8?vid=192
+#EXTINF:0,htv9
+#EXTGRP:viet
+https://freem3u.xyz/api/live/play.m3u8?vid=194
+#EXTINF:0,dong nai1
+#EXTGRP:viet
+https://freem3u.xyz/api/live/play.m3u8?vid=53
+#EXTINF:0,dong nai2
+#EXTGRP:viet
+https://freem3u.xyz/api/live/play.m3u8?vid=255
+#EXTINF:0,thuan viet
+#EXTGRP:viet
+https://freem3u.xyz/api/live/play.m3u8?vid=13
+#EXTINF:0,you tv
+#EXTGRP:viet
+https://freem3u.xyz/api/live/play.m3u8?vid=31
+#EXTINF:0,htvc travel and life
+#EXTGRP:viet
+https://freem3u.xyz/api/live/play.m3u8?vid=133
+#EXTINF:0,ontv info
+#EXTGRP:viet
+https://freem3u.xyz/api/live/play.m3u8?vid=189
+#EXTINF:0,thvl5
+#EXTGRP:viet
+https://freem3u.xyz/api/live/play.m3u8?vid=91
 
 #EXTINF:0,garuda
 #EXTGRP:id

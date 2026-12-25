@@ -1349,18 +1349,6 @@ https://cdn-euronews.akamaized.net/live/eds/euronews-de/25027/index.m3u8
 #EXTINF:0,rt de
 #EXTGRP:DE
 https://rt-fra.rttv.com/live/rtdeutsch/playlist.m3u8
-#EXTINF:0,orf 1 at
-#EXTGRP:DE
-https://test02.mdn.ors.at/orf/orf1/qxa/orf1.m3u8?http://88.212.7.11/live/test_orf_eins_tizen/playlist.m3u8
-#EXTINF:0,orf 2 at
-#EXTGRP:DE
-http://88.212.7.11/live/test_orf_zwei_tizen/playlist.m3u8
-#EXTINF:0,orf 3 at
-#EXTGRP:DE
-http://nekmqanm.velstraso.top/iptv/4WFGPXEW7AHPLB/32178/index.m3u8
-#EXTINF:0,o3 at
-#EXTGRP:DE
-https://studiocam-oe3.mdn.ors.at/out/u/studiocam_oe3/q6a/manifest.m3u8
 #EXTINF:0,swr3
 #EXTGRP:DE
 https://swrswr3vr-hls.akamaized.net/hls/live/2018683/swr3vr/master.m3u8
@@ -1412,9 +1400,6 @@ https://60efd7a2b4d02.streamlock.net/a_steiermark/ngrp:livestream_all/playlist.m
 #EXTINF:0,11nl
 #EXTGRP:DE
 https://s-6a2bde4a.b.cdn.bluebillywig.com/live/l1/tv/index.m3u8
-#EXTINF:-0,tirol
-#EXTGRP:DE
-https://streaming14.huberwebmedia.at/LiveApp/streams/livestream.m3u8
 #EXTINF:-0,aktuell
 #EXTGRP:DE
 https://tvaktuellr.iptv-playoutcenter.de/tvaktuellr/tvaktuellr.stream_1/playlist.m3u8
@@ -1502,21 +1487,56 @@ https://dy7fxpkq4ggk8.cloudfront.net/nlpo/clr-nlpo/rtv1/index.m3u8
 #EXTINF:-0,1twente
 #EXTGRP:DE
 https://ms7.mx-cd.net/dtv-11/198-989148/1Twente_TV.smil/chunklist_w954512639_b4292608_slNLD.m3u8
+
 #EXTINF:-0,rtl radio
-#EXTGRP:DE
+#EXTGRP:LU
 https://stream.rtl.lu/data/live/tele/rtlradiowebtv/1080p.m3u8
 #EXTINF:-0,rtl1
-#EXTGRP:DE
+#EXTGRP:LU
 https://stream.rtl.lu/data/live/tele/channel1/1080p.m3u8
 #EXTINF:-0,rtl2
-#EXTGRP:DE
+#EXTGRP:LU
 https://stream.rtl.lu/data/live/tele/channel2/1080p.m3u8
 #EXTINF:-0,rtl gold
-#EXTGRP:DE
+#EXTGRP:LU
 https://stream.rtl.lu/data/live/tele/rtlgold/1080p.m3u8
 #EXTINF:-0,rtl today
-#EXTGRP:DE
+#EXTGRP:LU
 https://stream.rtl.lu/data/live/tele/rtltodayradio/1080p.m3u8
+
+#EXTINF:0,orf 1
+#EXTGRP:AT
+https://test02.mdn.ors.at/orf/orf1/qxa/orf1.m3u8?http://88.212.7.11/live/test_orf_eins_tizen/playlist.m3u8
+#EXTINF:0,orf 2
+#EXTGRP:AT
+http://88.212.7.11/live/test_orf_zwei_tizen/playlist.m3u8
+#EXTINF:0,orf 3
+#EXTGRP:AT
+https://test02.mdn.ors.at/orf/orf3/qxa/orf3.m3u8
+#EXTINF:0,orf kids
+#EXTGRP:AT
+https://web12.mdn.ors.at/orf/web12/qxa/web12.m3u8
+#EXTINF:0,orf sport+
+#EXTGRP:AT
+https://test02.mdn.ors.at/orf/orfs/qxa/orfs.m3u8
+#EXTINF:0,kronehit
+#EXTGRP:AT
+https://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8
+#EXTINF:0,oe24
+#EXTGRP:AT
+https://oe24.mdn.ors.at/live/eds/oe24tv_hd/hls_nodrm/oe24tv_hd-nodrm.m3u8
+#EXTINF:0,rtv steyr
+#EXTGRP:AT
+http://iptv.rtv-ooe.at/stream.m3u8
+#EXTINF:-0,tirol
+#EXTGRP:AT
+https://streaming14.huberwebmedia.at/LiveApp/streams/livestream.m3u8
+#EXTINF:-0,kurier
+#EXTGRP:AT
+https://schautv.mdn.ors.at/live/eds/kuriertv_hd/hls_nodrm/kuriertv_hd-nodrm.m3u8
+#EXTINF:0,o3
+#EXTGRP:AT
+https://studiocam-oe3.mdn.ors.at/out/u/studiocam_oe3/q6a/manifest.m3u8
 
 #EXTINF:0,ct1
 #EXTGRP:CZ-SK
@@ -2107,7 +2127,7 @@ http://88.212.7.11/live/test_atv_hungary_1200_atk/playlist.m3u8
 http://88.212.7.11/live/test_atv_spirit/playlist.m3u8
 #EXTINF:0,euronews hu
 #EXTGRP:HU
-https://cdn-euronews.akamaized.net/live/eds/euronews-hu/25075/index.m3u8
+http://88.212.7.11/live/test_euronews_hu_1200_atk/playlist.m3u8?https://cdn-euronews.akamaized.net/live/eds/euronews-hu/25075/index.m3u8
 #EXTINF:0,tv2
 #EXTGRP:HU
 http://88.212.7.11/live/test_tv_2_hungary_1200_atk/playlist.m3u8
@@ -2122,7 +2142,7 @@ http://88.212.7.11/live/tv2_kids/index.m3u8
 http://88.212.7.11/live/tv2_comedy/index.m3u8
 #EXTINF:0,sef tv2
 #EXTGRP:HU
-http://88.212.15.19/live/test_lichi_tv_atk_tv/playlist.m3u8
+http://88.212.7.11/live/test_lichi_tv_atk_tv/playlist.m3u8
 #EXTINF:0,tv4
 #EXTGRP:HU
 http://88.212.7.11/live/test_tv_4_hun_atk_1200/playlist.m3u8
@@ -2138,9 +2158,6 @@ http://88.212.7.11/live/film4_hun/index.m3u8
 #EXTINF:0,arena4
 #EXTGRP:HU
 http://88.212.7.11/live/arena4/index.m3u8
-#EXTINF:0,euronews hun
-#EXTGRP:HU
-http://88.212.7.11/live/test_euronews_hu_1200_atk/playlist.m3u8
 #EXTINF:0,sorozat+
 #EXTGRP:HU
 http://88.212.7.11/live/test_sorozat_hungary_1200_atk/playlist.m3u8
@@ -2159,7 +2176,7 @@ http://88.212.7.11/live/kolyokklub_atk/index.m3u8
 #EXTINF:0,fem3
 #EXTGRP:HU
 http://88.212.7.11/live/test_fem3_atktv/playlist.m3u8
-#EXTINF:0,rtl hun
+#EXTINF:0,rtl hu
 #EXTGRP:HU
 http://88.212.7.11/live/test_rtl_klub_hungary_1200_atk/playlist.m3u8
 #EXTINF:0,rtl ketto
@@ -2174,55 +2191,55 @@ http://88.212.7.11/live/rtl_otthon_atk/index.m3u8
 #EXTINF:0,rtl gold
 #EXTGRP:HU
 http://88.212.7.11/live/test_film_plus_2_hungary_1200_atk/playlist.m3u8
-#EXTINF:0,prime hun
+#EXTINF:0,prime hu
 #EXTGRP:HU
 http://88.212.7.11/live/prime/index.m3u8
-#EXTINF:0,spektrum hun
+#EXTINF:0,spektrum hu
 #EXTGRP:HU
-http://88.212.7.17/live/spektrum_hun/index.m3u8
-#EXTINF:0,spektrum home hun
+http://88.212.7.11/live/spektrum_hun/index.m3u8
+#EXTINF:0,spektrum home hu
 #EXTGRP:HU
 http://88.212.7.11/live/spektrum_home_hun/index.m3u8
-#EXTINF:0,travel hun
+#EXTINF:0,travel hu
 #EXTGRP:HU
 http://88.212.7.11/live/travel_hun/index.m3u8
-#EXTINF:0,discovery hun
+#EXTINF:0,discovery hu
 #EXTGRP:HU
 http://88.212.7.11/live/discovery_hungary/index.m3u8
-#EXTINF:0,tlc hun
+#EXTINF:0,tlc hu
 #EXTGRP:HU
 http://88.212.7.11/live/tlc_hungary/index.m3u8
-#EXTINF:0,food hun
+#EXTINF:0,food hu
 #EXTGRP:HU
 http://88.212.7.11/live/fn_hungary/index.m3u8
-#EXTINF:0,history hun
+#EXTINF:0,history hu
 #EXTGRP:HU
 http://88.212.7.11/live/history_hun/index.m3u8
-#EXTINF:0,travelxp hun
+#EXTINF:0,travelxp hu
 #EXTGRP:HU
 http://88.212.7.11/live/travel_xp_hun/index.m3u8
-#EXTINF:0,hgtv hun
+#EXTINF:0,hgtv hu
 #EXTGRP:HU
 http://88.212.7.11/live/hgtv_hun/index.m3u8
-#EXTINF:0,id hun
+#EXTINF:0,id hu
 #EXTGRP:HU
 http://88.212.7.11/live/id_hun/index.m3u8
-#EXTINF:0,ngc hun
+#EXTINF:0,ngc hu
 #EXTGRP:HU
 http://88.212.7.11/live/ngc_hun/index.m3u8
-#EXTINF:0,ngw hun
+#EXTINF:0,ngw hu
 #EXTGRP:HU
 http://88.212.7.11/live/ngw_hun/index.m3u8
-#EXTINF:0,amc hun
+#EXTINF:0,amc hu
 #EXTGRP:HU
 http://88.212.7.11/live/amc_hun/index.m3u8
-#EXTINF:0,axn hun
+#EXTINF:0,axn hu
 #EXTGRP:HU
 ttp://88.212.7.11/live/axn_hun/index.m3u8
 #EXTINF:0,ozone
 #EXTGRP:HU
 http://88.212.7.11/live/ozone/index.m3u8
-#EXTINF:0,life hun
+#EXTINF:0,life hu
 #EXTGRP:HU
 http://88.212.7.11/live/lifetv/index.m3u8
 #EXTINF:0,viasat film
@@ -2243,10 +2260,10 @@ http://88.212.7.11/live/izaura/index.m3u8
 #EXTINF:0,jocky
 #EXTGRP:HU
 http://88.212.7.11/live/jocky/index.m3u8
-#EXTINF:0,filmbox hun
+#EXTINF:0,filmbox hu
 #EXTGRP:HU
 http://88.212.7.11/live/filmbox_hungary/index.m3u8
-#EXTINF:0,filmbox+hun
+#EXTINF:0,filmbox+hu
 #EXTGRP:HU
 http://88.212.7.11/live/test_filmbox_plus_hun_atk_1200/playlist.m3u8
 #EXTINF:0,filmbox family
@@ -2306,25 +2323,25 @@ http://88.212.7.11/live/apostol_tv/index.m3u8
 #EXTINF:0,disney hun
 #EXTGRP:HU
 http://88.212.7.11/live/disney_channel_hun/index.m3u8
-#EXTINF:0,nick hun
+#EXTINF:0,nick hu
 #EXTGRP:HU
 http://88.212.7.11/live/test_nickelodeon_hu_1200_atk/playlist.m3u8
-#EXTINF:0,nicktoons hun
+#EXTINF:0,nicktoons hu
 #EXTGRP:HU
 http://88.212.7.11/live/nicktoons_hungary/index.m3u8
-#EXTINF:0,nick junior hun
+#EXTINF:0,nick junior hu
 #EXTGRP:HU
 http://88.212.7.11/live/nick_junior_hun/index.m3u8
-#EXTINF:0,nick jr hun
+#EXTINF:0,nick jr hu
 #EXTGRP:HU
 http://88.212.7.11/live/test_nick_jr_hu_1200_atk/playlist.m3u8
-#EXTINF:0,minimax hun
+#EXTINF:0,minimax hu
 #EXTGRP:HU
 http://88.212.7.11/live/minimax_hun/index.m3u8
-#EXTINF:0,esp1
+#EXTINF:0,esp1hu
 #EXTGRP:HU
 http://88.212.7.11/live/esp1_hun/index.m3u8
-#EXTINF:0,esp2
+#EXTINF:0,esp2hu
 #EXTGRP:HU
 http://88.212.7.11/live/esp2_hun/index.m3u8
 #EXTINF:0,sport1
